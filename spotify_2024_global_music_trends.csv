@@ -1,0 +1,1001 @@
+track_name,artist,album,release_date,genre,language,duration_ms,streams,country
+Track_1,Ariana Grande,Album_67,19-06-2024,Country,Korean,171526,9144988,Germany
+Track_2,Ed Sheeran,Album_76,04-12-2024,Indie,French,268112,918949,India
+Track_3,BTS,Album_182,10-05-2024,Country,Hindi,244480,1364260,Japan
+Track_4,Ariana Grande,Album_198,31-08-2024,Reggae,German,317498,3600330,Canada
+Track_5,Taylor Swift,Album_45,24-08-2024,Country,English,317158,3463152,Canada
+Track_6,Taylor Swift,Album_190,10-11-2024,Indie,German,175059,4658678,Canada
+Track_7,Eminem,Album_96,06-02-2024,EDM,Hindi,210534,1438036,South Korea
+Track_8,Eminem,Album_92,23-02-2024,Country,French,296621,4330401,Japan
+Track_9,The Weeknd,Album_143,15-08-2024,Country,German,287269,6219043,UK
+Track_10,Taylor Swift,Album_134,22-05-2024,Hip-Hop,Portuguese,326213,3252619,France
+Track_11,Shakira,Album_146,09-10-2024,Pop,Korean,206451,9524389,USA
+Track_12,BTS,Album_186,16-10-2024,Rock,Spanish,224837,7796178,Germany
+Track_13,Billie Eilish,Album_170,21-04-2024,Pop,English,308718,9181686,Brazil
+Track_14,Ed Sheeran,Album_108,25-01-2024,Country,Spanish,254488,7008021,Japan
+Track_15,Billie Eilish,Album_85,29-05-2024,Indie,Korean,251418,1175338,South Korea
+Track_16,Eminem,Album_3,23-05-2024,R&B,Spanish,343262,6572546,France
+Track_17,Billie Eilish,Album_160,07-10-2024,Pop,Spanish,253594,6749154,India
+Track_18,Shakira,Album_129,03-12-2024,R&B,French,149831,2891610,Germany
+Track_19,Bad Bunny,Album_113,21-09-2024,Rock,Spanish,153078,5003079,Japan
+Track_20,The Weeknd,Album_61,26-03-2024,Indie,German,234629,5903711,Mexico
+Track_21,Billie Eilish,Album_140,10-03-2024,Classical,German,234327,8727439,USA
+Track_22,Ed Sheeran,Album_89,22-01-2024,Country,Portuguese,240236,8433097,South Korea
+Track_23,Eminem,Album_146,05-10-2024,Reggae,Japanese,325682,564786,Mexico
+Track_24,The Weeknd,Album_115,02-06-2024,EDM,German,342761,4798462,Brazil
+Track_25,Taylor Swift,Album_116,19-02-2024,Indie,English,332788,493558,Germany
+Track_26,Taylor Swift,Album_130,28-07-2024,Hip-Hop,Korean,259084,1889338,Germany
+Track_27,Taylor Swift,Album_95,05-01-2024,Pop,Korean,289790,2267678,Mexico
+Track_28,Ariana Grande,Album_165,01-05-2024,Jazz,English,172882,3554719,South Korea
+Track_29,Ed Sheeran,Album_176,09-01-2024,Reggae,Japanese,284101,9315651,India
+Track_30,Ed Sheeran,Album_22,22-06-2024,Indie,French,251612,6774086,USA
+Track_31,Taylor Swift,Album_38,19-12-2024,Country,Spanish,164040,8683746,India
+Track_32,Eminem,Album_192,11-11-2024,Jazz,Hindi,137502,5315844,Brazil
+Track_33,Eminem,Album_73,31-07-2024,EDM,Japanese,328730,9707086,France
+Track_34,Shakira,Album_55,05-11-2024,Pop,Japanese,167604,9893110,Brazil
+Track_35,Taylor Swift,Album_55,13-11-2024,Jazz,German,229162,941893,UK
+Track_36,BTS,Album_124,31-08-2024,Country,English,142225,5447562,Brazil
+Track_37,Billie Eilish,Album_194,05-08-2024,Hip-Hop,Japanese,211422,4434908,India
+Track_38,Billie Eilish,Album_82,19-07-2024,Reggae,French,224022,8352812,USA
+Track_39,The Weeknd,Album_34,14-04-2024,Country,Hindi,130181,7672796,Canada
+Track_40,Shakira,Album_139,25-09-2024,Reggae,German,162218,9391874,South Korea
+Track_41,The Weeknd,Album_12,20-03-2024,R&B,Spanish,299773,5898402,France
+Track_42,Taylor Swift,Album_144,13-01-2024,Hip-Hop,English,151247,896291,India
+Track_43,Bad Bunny,Album_161,04-02-2024,Rock,Japanese,278740,5548400,Canada
+Track_44,The Weeknd,Album_14,05-09-2024,EDM,Korean,353344,9452824,USA
+Track_45,Billie Eilish,Album_169,18-03-2024,Indie,Japanese,293058,214187,India
+Track_46,Ed Sheeran,Album_35,13-01-2024,Rock,English,349580,9042864,UK
+Track_47,Ariana Grande,Album_158,27-11-2024,Jazz,English,342094,6751994,South Korea
+Track_48,BTS,Album_172,14-08-2024,Classical,German,199201,1885423,Japan
+Track_49,Shakira,Album_143,18-09-2024,EDM,Portuguese,147461,4983603,Germany
+Track_50,Shakira,Album_94,13-12-2024,Reggae,Japanese,270243,9342523,USA
+Track_51,Bad Bunny,Album_189,19-02-2024,Reggae,Spanish,138020,2629386,Brazil
+Track_52,Shakira,Album_135,31-07-2024,R&B,German,183125,473999,Canada
+Track_53,Ariana Grande,Album_164,23-04-2024,Pop,Spanish,168202,8805485,Canada
+Track_54,Bad Bunny,Album_75,30-06-2024,Classical,English,290139,8048841,South Korea
+Track_55,Eminem,Album_39,04-05-2024,Classical,Korean,328167,2063648,France
+Track_56,Shakira,Album_85,25-06-2024,Reggae,German,285039,4206990,Germany
+Track_57,Ariana Grande,Album_134,22-07-2024,Classical,Korean,137296,2217864,France
+Track_58,Ed Sheeran,Album_118,18-06-2024,Indie,German,148584,429163,USA
+Track_59,BTS,Album_86,07-07-2024,Indie,English,167564,4436177,USA
+Track_60,Taylor Swift,Album_9,18-11-2024,Pop,English,219251,1746464,USA
+Track_61,Shakira,Album_133,12-03-2024,Indie,Spanish,224425,6885983,Germany
+Track_62,BTS,Album_166,22-10-2024,Indie,Japanese,189344,8126716,France
+Track_63,Ed Sheeran,Album_180,19-11-2024,Country,French,126093,5696164,Japan
+Track_64,Ed Sheeran,Album_197,06-09-2024,R&B,English,345558,6585502,Mexico
+Track_65,Ariana Grande,Album_50,13-03-2024,Hip-Hop,Korean,246079,9086191,India
+Track_66,The Weeknd,Album_94,06-01-2024,R&B,English,248974,5068701,Japan
+Track_67,Ariana Grande,Album_1,14-07-2024,Indie,Portuguese,309929,3077578,Mexico
+Track_68,The Weeknd,Album_80,22-10-2024,Jazz,English,284857,3394931,Mexico
+Track_69,Shakira,Album_74,22-11-2024,Indie,Korean,265592,7838078,South Korea
+Track_70,Ed Sheeran,Album_62,26-08-2024,EDM,Japanese,177151,6020244,UK
+Track_71,The Weeknd,Album_187,10-03-2024,EDM,Japanese,275477,9337801,South Korea
+Track_72,Ariana Grande,Album_33,18-07-2024,Reggae,German,184156,5065679,USA
+Track_73,Billie Eilish,Album_169,25-10-2024,Jazz,French,211680,9329170,USA
+Track_74,BTS,Album_86,07-12-2024,R&B,Hindi,225720,3285420,Mexico
+Track_75,Shakira,Album_51,20-05-2024,EDM,Portuguese,185137,8976163,Germany
+Track_76,The Weeknd,Album_25,25-05-2024,EDM,French,195442,5467652,Brazil
+Track_77,BTS,Album_143,13-03-2024,Indie,Korean,274253,1938940,Germany
+Track_78,The Weeknd,Album_172,19-09-2024,Classical,Portuguese,154583,3612241,Mexico
+Track_79,Ed Sheeran,Album_155,06-05-2024,Classical,Korean,168743,9118079,South Korea
+Track_80,Shakira,Album_84,10-01-2024,Jazz,Portuguese,243162,5567531,Mexico
+Track_81,Drake,Album_111,16-04-2024,Rock,Spanish,226806,5686067,Brazil
+Track_82,Eminem,Album_99,01-05-2024,Pop,Hindi,263984,3085805,UK
+Track_83,Eminem,Album_183,09-03-2024,Pop,Korean,299145,68084,UK
+Track_84,Ed Sheeran,Album_17,20-09-2024,Hip-Hop,Spanish,296797,1612303,Brazil
+Track_85,BTS,Album_52,24-04-2024,Indie,Korean,180408,726573,Canada
+Track_86,Shakira,Album_10,30-05-2024,Reggae,English,123206,2970936,Japan
+Track_87,Drake,Album_136,15-07-2024,Jazz,Portuguese,343677,1022562,Canada
+Track_88,Drake,Album_61,19-10-2024,R&B,English,329056,3414222,France
+Track_89,BTS,Album_25,08-08-2024,EDM,Hindi,305057,8339267,UK
+Track_90,The Weeknd,Album_125,31-10-2024,Reggae,Hindi,235543,8566425,France
+Track_91,BTS,Album_110,31-01-2024,Country,French,121971,3196478,Canada
+Track_92,Eminem,Album_70,30-11-2024,R&B,Spanish,359620,1755323,USA
+Track_93,Eminem,Album_32,21-12-2024,Indie,Korean,280668,2030537,France
+Track_94,Drake,Album_193,14-07-2024,Classical,French,294407,9033071,Canada
+Track_95,Ariana Grande,Album_186,15-10-2024,Classical,Hindi,125522,2724153,Mexico
+Track_96,Billie Eilish,Album_73,02-10-2024,Country,German,311461,5564214,France
+Track_97,Drake,Album_43,05-07-2024,Classical,Hindi,303392,5103898,France
+Track_98,Shakira,Album_115,21-08-2024,Hip-Hop,English,211832,7761755,Brazil
+Track_99,Ariana Grande,Album_152,25-06-2024,Country,English,326970,5763311,UK
+Track_100,Billie Eilish,Album_52,16-10-2024,Classical,French,152943,8817024,Canada
+Track_101,The Weeknd,Album_145,12-10-2024,Pop,Korean,248978,7949682,Canada
+Track_102,Drake,Album_75,27-05-2024,Classical,Japanese,196890,9971458,UK
+Track_103,The Weeknd,Album_1,28-05-2024,Classical,French,167528,4079310,Japan
+Track_104,Ariana Grande,Album_153,18-12-2024,Classical,English,275690,2792933,Canada
+Track_105,Taylor Swift,Album_57,23-12-2024,Classical,German,258484,3775685,India
+Track_106,Shakira,Album_189,04-05-2024,R&B,Korean,273088,7727873,Japan
+Track_107,Ariana Grande,Album_145,03-10-2024,EDM,Spanish,129791,7088750,Mexico
+Track_108,Drake,Album_135,13-09-2024,Classical,Korean,263869,173627,India
+Track_109,Shakira,Album_26,07-07-2024,Jazz,French,212786,2720368,India
+Track_110,Eminem,Album_107,14-10-2024,Country,English,241710,9721625,Mexico
+Track_111,Taylor Swift,Album_145,04-06-2024,Jazz,Japanese,260930,2113415,UK
+Track_112,Taylor Swift,Album_180,03-03-2024,Jazz,Korean,253320,8282821,France
+Track_113,The Weeknd,Album_89,04-02-2024,Rock,French,283529,3885171,Germany
+Track_114,BTS,Album_22,06-11-2024,Reggae,Japanese,174220,4768321,Brazil
+Track_115,Taylor Swift,Album_35,30-06-2024,R&B,Spanish,263947,1566457,Germany
+Track_116,Ed Sheeran,Album_111,01-06-2024,Jazz,Japanese,358640,3533112,South Korea
+Track_117,Eminem,Album_146,28-10-2024,Indie,Korean,359498,4635513,France
+Track_118,The Weeknd,Album_31,02-05-2024,R&B,French,148275,5972475,Mexico
+Track_119,Shakira,Album_6,23-11-2024,Classical,English,213474,8577339,Japan
+Track_120,Taylor Swift,Album_161,09-03-2024,Reggae,English,166851,456046,Canada
+Track_121,Taylor Swift,Album_58,21-12-2024,Rock,French,127677,6997441,Mexico
+Track_122,Eminem,Album_88,01-05-2024,Country,German,314736,934208,Canada
+Track_123,Shakira,Album_20,08-06-2024,Pop,Japanese,357421,6429178,Mexico
+Track_124,Ariana Grande,Album_197,02-02-2024,Classical,German,347045,5298412,Mexico
+Track_125,Shakira,Album_7,12-10-2024,Country,Portuguese,341606,8379150,Germany
+Track_126,Ariana Grande,Album_30,12-05-2024,Indie,Japanese,233360,9364242,Brazil
+Track_127,Ed Sheeran,Album_142,30-09-2024,Rock,Hindi,326065,504008,Brazil
+Track_128,Billie Eilish,Album_133,27-05-2024,Rock,German,358323,7004106,Japan
+Track_129,Eminem,Album_88,04-04-2024,Jazz,Portuguese,210974,8179588,USA
+Track_130,Ariana Grande,Album_32,12-10-2024,R&B,Portuguese,327220,9395248,India
+Track_131,Taylor Swift,Album_50,27-01-2024,Jazz,Portuguese,348392,1428975,USA
+Track_132,Ariana Grande,Album_57,06-06-2024,Rock,French,143537,578597,Germany
+Track_133,Billie Eilish,Album_63,01-07-2024,R&B,Spanish,248631,3134895,Mexico
+Track_134,Ed Sheeran,Album_103,01-07-2024,Rock,Spanish,249402,145519,Germany
+Track_135,BTS,Album_97,22-08-2024,Hip-Hop,German,268134,8737880,UK
+Track_136,Drake,Album_155,27-09-2024,Classical,Korean,166748,800937,India
+Track_137,Shakira,Album_38,06-12-2024,EDM,Korean,298165,1928756,Japan
+Track_138,Eminem,Album_53,29-06-2024,Reggae,French,289264,3107034,France
+Track_139,Billie Eilish,Album_136,17-09-2024,R&B,Korean,196012,1899679,USA
+Track_140,Bad Bunny,Album_2,30-09-2024,Country,French,208767,9284672,USA
+Track_141,Ed Sheeran,Album_94,14-03-2024,Pop,French,230855,2880314,USA
+Track_142,Shakira,Album_34,17-01-2024,Reggae,Spanish,248749,664704,India
+Track_143,BTS,Album_126,26-12-2024,Jazz,French,142354,5523934,France
+Track_144,Ariana Grande,Album_17,07-12-2024,R&B,French,268248,8379621,Brazil
+Track_145,Billie Eilish,Album_111,26-12-2024,EDM,Japanese,253084,7829801,Mexico
+Track_146,Drake,Album_30,08-04-2024,Classical,Hindi,200297,8405336,USA
+Track_147,Ariana Grande,Album_40,20-08-2024,Jazz,Japanese,134506,99568,Japan
+Track_148,Drake,Album_173,18-06-2024,Country,Korean,258540,9737725,Canada
+Track_149,Ed Sheeran,Album_26,17-04-2024,Classical,English,310560,1932625,Mexico
+Track_150,Eminem,Album_129,14-09-2024,Indie,French,143042,1446355,Canada
+Track_151,Ed Sheeran,Album_123,09-01-2024,Hip-Hop,Hindi,214739,8309583,Canada
+Track_152,Billie Eilish,Album_169,05-09-2024,R&B,Korean,301656,1808749,Mexico
+Track_153,Billie Eilish,Album_104,22-07-2024,R&B,Japanese,235536,3048187,UK
+Track_154,Bad Bunny,Album_57,05-08-2024,Rock,Portuguese,227083,7774848,USA
+Track_155,Taylor Swift,Album_104,29-02-2024,Pop,French,168912,3755828,USA
+Track_156,Ariana Grande,Album_63,28-06-2024,Pop,Japanese,183608,8775756,Japan
+Track_157,Shakira,Album_139,01-08-2024,Rock,Spanish,210702,8315254,Germany
+Track_158,Taylor Swift,Album_183,22-12-2024,Classical,French,197049,2323356,India
+Track_159,BTS,Album_68,30-09-2024,R&B,Spanish,303782,7661838,Germany
+Track_160,BTS,Album_114,19-02-2024,Jazz,Korean,264733,1415031,Canada
+Track_161,Drake,Album_66,03-01-2024,Classical,Spanish,124395,3621948,South Korea
+Track_162,Billie Eilish,Album_101,15-10-2024,Classical,English,196548,2636147,Japan
+Track_163,Drake,Album_193,24-12-2024,Reggae,Korean,238559,7715797,UK
+Track_164,Ed Sheeran,Album_83,29-12-2024,Country,Spanish,155245,5067015,Mexico
+Track_165,Eminem,Album_105,08-01-2024,Classical,Hindi,219414,5949634,France
+Track_166,The Weeknd,Album_38,15-08-2024,Reggae,English,344882,8653910,Germany
+Track_167,Shakira,Album_72,01-03-2024,Classical,Portuguese,161078,7046616,Canada
+Track_168,Ariana Grande,Album_18,11-04-2024,Reggae,Spanish,225484,6262570,Canada
+Track_169,Taylor Swift,Album_83,21-04-2024,Country,French,205294,7986019,South Korea
+Track_170,Billie Eilish,Album_132,12-10-2024,EDM,German,287370,1262905,Japan
+Track_171,Taylor Swift,Album_124,09-05-2024,Reggae,Portuguese,146965,4761757,Japan
+Track_172,Bad Bunny,Album_7,08-10-2024,R&B,Portuguese,241298,5259264,Japan
+Track_173,Taylor Swift,Album_183,16-01-2024,Indie,Korean,226289,7530072,USA
+Track_174,The Weeknd,Album_195,30-08-2024,Rock,German,194663,1268638,Japan
+Track_175,Ariana Grande,Album_192,12-07-2024,Classical,Japanese,235013,1266308,India
+Track_176,BTS,Album_29,10-08-2024,Rock,Spanish,308870,8169680,Germany
+Track_177,The Weeknd,Album_8,04-04-2024,Country,French,286620,4501119,Japan
+Track_178,Ariana Grande,Album_101,17-01-2024,R&B,Portuguese,130664,552904,Japan
+Track_179,Billie Eilish,Album_114,24-10-2024,Pop,Hindi,247665,3139908,Brazil
+Track_180,The Weeknd,Album_164,25-12-2024,Classical,Korean,308612,9346534,France
+Track_181,Eminem,Album_128,10-07-2024,Country,Portuguese,188531,4061435,USA
+Track_182,Shakira,Album_160,22-04-2024,Country,Japanese,345224,9182122,France
+Track_183,Taylor Swift,Album_25,09-06-2024,Reggae,German,293253,4317320,Mexico
+Track_184,Taylor Swift,Album_156,22-06-2024,Jazz,English,154025,5038870,France
+Track_185,Billie Eilish,Album_111,03-01-2024,Jazz,Portuguese,311943,6198114,USA
+Track_186,BTS,Album_89,25-09-2024,Classical,Korean,298292,7981682,USA
+Track_187,The Weeknd,Album_151,04-10-2024,Indie,Portuguese,206762,6023550,UK
+Track_188,Eminem,Album_75,12-05-2024,R&B,Korean,350060,6196706,India
+Track_189,Ed Sheeran,Album_92,31-08-2024,EDM,Spanish,281988,1091863,South Korea
+Track_190,Shakira,Album_93,26-09-2024,Reggae,Spanish,222729,6565920,Japan
+Track_191,BTS,Album_24,09-11-2024,Reggae,Hindi,208638,7979605,Germany
+Track_192,BTS,Album_191,29-03-2024,Reggae,Portuguese,217878,2965869,Mexico
+Track_193,Taylor Swift,Album_98,31-07-2024,Classical,Hindi,266182,9726652,France
+Track_194,Ariana Grande,Album_75,30-01-2024,Pop,Portuguese,156754,8272706,Brazil
+Track_195,BTS,Album_186,01-03-2024,EDM,Japanese,184340,2866494,Germany
+Track_196,Bad Bunny,Album_108,23-05-2024,Pop,German,165626,4259597,USA
+Track_197,Ed Sheeran,Album_89,19-03-2024,Pop,English,148024,1215779,UK
+Track_198,BTS,Album_163,28-11-2024,Jazz,German,128498,9794139,Germany
+Track_199,Ed Sheeran,Album_168,27-01-2024,Hip-Hop,Japanese,196663,5988530,USA
+Track_200,Shakira,Album_90,05-07-2024,Pop,German,282216,7249557,Mexico
+Track_201,Taylor Swift,Album_84,01-01-2024,EDM,Hindi,291826,6456907,Brazil
+Track_202,Ariana Grande,Album_140,03-02-2024,EDM,English,214261,8171766,Brazil
+Track_203,Drake,Album_73,21-02-2024,Hip-Hop,Spanish,154670,2165007,USA
+Track_204,Ariana Grande,Album_44,21-04-2024,EDM,Portuguese,326764,9651068,Japan
+Track_205,Bad Bunny,Album_141,30-01-2024,Pop,Japanese,343317,5251692,Japan
+Track_206,Ariana Grande,Album_195,08-06-2024,Hip-Hop,Japanese,174081,475034,South Korea
+Track_207,Taylor Swift,Album_163,15-07-2024,Classical,Japanese,295770,7059736,Germany
+Track_208,Bad Bunny,Album_51,03-08-2024,Indie,Spanish,261473,9202170,India
+Track_209,Eminem,Album_72,20-09-2024,Classical,Japanese,205653,6117363,USA
+Track_210,Ed Sheeran,Album_53,01-05-2024,Rock,Korean,159514,9745885,Germany
+Track_211,Billie Eilish,Album_66,28-11-2024,Reggae,English,302393,1440219,France
+Track_212,The Weeknd,Album_92,12-12-2024,Indie,French,341306,6955811,France
+Track_213,Ariana Grande,Album_18,25-09-2024,Reggae,French,140205,927324,Japan
+Track_214,The Weeknd,Album_46,26-01-2024,Country,Spanish,223429,3758313,India
+Track_215,Taylor Swift,Album_29,02-08-2024,Country,English,249836,8348606,Canada
+Track_216,Shakira,Album_88,19-09-2024,Classical,Korean,347989,6182597,Mexico
+Track_217,Ed Sheeran,Album_117,23-03-2024,Country,Portuguese,253652,9518629,Brazil
+Track_218,Shakira,Album_76,15-08-2024,EDM,German,244691,8174022,Brazil
+Track_219,Billie Eilish,Album_81,16-04-2024,Rock,English,352574,7855203,USA
+Track_220,Eminem,Album_57,06-08-2024,Indie,Japanese,280881,8438771,Germany
+Track_221,Taylor Swift,Album_161,27-08-2024,Reggae,Spanish,130259,3614246,Japan
+Track_222,Ariana Grande,Album_174,12-08-2024,Indie,Portuguese,345763,2053509,Mexico
+Track_223,BTS,Album_190,10-02-2024,Country,Hindi,142045,1102716,Brazil
+Track_224,Taylor Swift,Album_77,07-06-2024,Classical,Spanish,149225,8319861,France
+Track_225,Taylor Swift,Album_142,22-11-2024,Rock,German,314710,2818080,UK
+Track_226,Ed Sheeran,Album_97,17-01-2024,R&B,French,287323,552321,Mexico
+Track_227,Eminem,Album_105,30-07-2024,Pop,Japanese,156478,3264208,Canada
+Track_228,Eminem,Album_124,29-08-2024,R&B,Korean,229852,3053572,South Korea
+Track_229,Shakira,Album_54,24-01-2024,Classical,Korean,294658,6527480,Japan
+Track_230,Ariana Grande,Album_148,27-10-2024,Pop,Japanese,143152,3506406,Brazil
+Track_231,Ed Sheeran,Album_131,28-05-2024,Pop,Hindi,157489,4865025,UK
+Track_232,Eminem,Album_107,22-02-2024,Rock,Korean,304614,4870297,India
+Track_233,Ed Sheeran,Album_32,16-09-2024,Country,English,240567,6073568,Brazil
+Track_234,Billie Eilish,Album_79,02-05-2024,Hip-Hop,French,205005,6350908,Germany
+Track_235,Ed Sheeran,Album_46,13-11-2024,Country,Portuguese,228818,5349025,Mexico
+Track_236,Ariana Grande,Album_56,18-03-2024,Rock,French,121382,9311600,France
+Track_237,Billie Eilish,Album_37,29-12-2024,Pop,English,147384,2531575,Canada
+Track_238,Taylor Swift,Album_200,07-09-2024,Country,German,160261,3008816,Brazil
+Track_239,The Weeknd,Album_141,18-04-2024,Hip-Hop,English,300549,9907968,UK
+Track_240,Eminem,Album_95,08-07-2024,R&B,Portuguese,145640,3547955,France
+Track_241,Ariana Grande,Album_159,08-01-2024,Indie,Portuguese,159866,8241459,South Korea
+Track_242,Taylor Swift,Album_83,03-01-2024,Jazz,German,187965,7478117,India
+Track_243,Ed Sheeran,Album_24,30-05-2024,Country,Spanish,317476,8349219,Japan
+Track_244,Ed Sheeran,Album_157,22-07-2024,Classical,German,183304,6443801,UK
+Track_245,Billie Eilish,Album_159,04-04-2024,Hip-Hop,English,154685,2133540,India
+Track_246,Ed Sheeran,Album_198,17-10-2024,Jazz,German,316708,4195098,South Korea
+Track_247,Bad Bunny,Album_130,01-09-2024,Classical,Hindi,216669,5159763,South Korea
+Track_248,Bad Bunny,Album_164,21-01-2024,Classical,Spanish,282462,7988374,Japan
+Track_249,Shakira,Album_120,23-04-2024,Country,English,308977,5945025,France
+Track_250,Ed Sheeran,Album_166,29-08-2024,Rock,German,286376,7962539,Canada
+Track_251,Drake,Album_140,20-03-2024,Hip-Hop,French,303338,5451174,USA
+Track_252,Ed Sheeran,Album_100,07-02-2024,EDM,Spanish,154425,1886976,Canada
+Track_253,Bad Bunny,Album_156,13-01-2024,Indie,German,337275,4235823,India
+Track_254,Ed Sheeran,Album_6,13-12-2024,Country,Korean,136246,2529467,Brazil
+Track_255,The Weeknd,Album_99,28-07-2024,R&B,Spanish,189614,2420743,Brazil
+Track_256,Billie Eilish,Album_177,13-06-2024,Jazz,Spanish,185496,8447338,Canada
+Track_257,Bad Bunny,Album_72,22-04-2024,Pop,Japanese,337084,9630932,India
+Track_258,The Weeknd,Album_95,13-08-2024,Country,German,297920,9771819,UK
+Track_259,Taylor Swift,Album_125,25-05-2024,Indie,Japanese,164339,3859303,India
+Track_260,BTS,Album_13,15-02-2024,Classical,French,322748,9537755,South Korea
+Track_261,BTS,Album_82,18-03-2024,Hip-Hop,Spanish,260650,3046215,UK
+Track_262,Eminem,Album_196,08-11-2024,Indie,Hindi,144214,7472563,UK
+Track_263,Bad Bunny,Album_193,12-08-2024,Country,Portuguese,348081,8794849,Germany
+Track_264,Drake,Album_43,12-06-2024,Reggae,English,311168,8990186,UK
+Track_265,Ariana Grande,Album_41,10-12-2024,Indie,French,204724,5246726,Mexico
+Track_266,Bad Bunny,Album_138,07-03-2024,Pop,Korean,185623,750285,Brazil
+Track_267,Bad Bunny,Album_58,17-01-2024,Country,Portuguese,293313,3476461,Canada
+Track_268,Drake,Album_33,08-03-2024,Rock,Portuguese,163667,6474173,France
+Track_269,Shakira,Album_90,19-01-2024,Pop,Spanish,284970,254759,Canada
+Track_270,Ed Sheeran,Album_5,06-06-2024,Jazz,French,161256,7482011,Germany
+Track_271,Eminem,Album_120,18-01-2024,Indie,Japanese,282963,7731627,Japan
+Track_272,Billie Eilish,Album_10,20-10-2024,EDM,Spanish,227401,6386088,Canada
+Track_273,Ariana Grande,Album_128,17-12-2024,Reggae,Portuguese,285135,1433735,Germany
+Track_274,Eminem,Album_116,20-01-2024,Country,Portuguese,149528,3862124,Canada
+Track_275,Ariana Grande,Album_58,24-01-2024,R&B,Portuguese,252830,5519131,India
+Track_276,Bad Bunny,Album_81,10-04-2024,R&B,Hindi,329421,2767625,Brazil
+Track_277,Taylor Swift,Album_84,28-08-2024,Jazz,Japanese,138077,496002,South Korea
+Track_278,Billie Eilish,Album_153,12-05-2024,Jazz,Spanish,355209,908648,France
+Track_279,Drake,Album_133,16-03-2024,Jazz,French,233359,5491177,Japan
+Track_280,Ariana Grande,Album_180,20-04-2024,Country,German,160439,1293266,Mexico
+Track_281,Drake,Album_64,01-04-2024,Classical,English,339647,2056242,Germany
+Track_282,Bad Bunny,Album_158,15-02-2024,Hip-Hop,Japanese,327356,6051501,South Korea
+Track_283,Billie Eilish,Album_151,19-08-2024,Rock,German,263289,9113108,Brazil
+Track_284,Drake,Album_92,04-09-2024,R&B,English,279892,1680310,France
+Track_285,Shakira,Album_188,23-07-2024,Hip-Hop,German,300237,6245107,France
+Track_286,Bad Bunny,Album_90,29-11-2024,Reggae,English,153890,8208217,Brazil
+Track_287,Ed Sheeran,Album_99,24-01-2024,Rock,French,240845,1741447,Germany
+Track_288,Ariana Grande,Album_183,05-11-2024,R&B,Korean,255752,4692220,India
+Track_289,Ariana Grande,Album_44,20-01-2024,Country,Japanese,230569,795574,Canada
+Track_290,Billie Eilish,Album_151,02-12-2024,EDM,German,217291,6771418,France
+Track_291,The Weeknd,Album_89,14-02-2024,Hip-Hop,Hindi,236313,2222190,Japan
+Track_292,Bad Bunny,Album_55,07-06-2024,Country,Korean,250004,5862544,South Korea
+Track_293,The Weeknd,Album_132,13-12-2024,Hip-Hop,Spanish,315774,4186256,USA
+Track_294,Eminem,Album_105,21-01-2024,Hip-Hop,Korean,201744,3612473,France
+Track_295,BTS,Album_141,17-08-2024,Reggae,English,218741,4539317,South Korea
+Track_296,The Weeknd,Album_105,15-05-2024,Country,Korean,198439,3570028,Canada
+Track_297,Drake,Album_193,25-12-2024,Rock,Japanese,234993,3977114,France
+Track_298,Taylor Swift,Album_128,28-04-2024,EDM,Hindi,273172,7577825,India
+Track_299,Ariana Grande,Album_18,13-04-2024,EDM,German,157184,1162737,India
+Track_300,BTS,Album_66,22-09-2024,Reggae,French,170021,3834805,Germany
+Track_301,Drake,Album_11,25-02-2024,Jazz,English,167763,7532595,UK
+Track_302,Eminem,Album_130,21-06-2024,Hip-Hop,Spanish,214923,2517836,India
+Track_303,Bad Bunny,Album_15,14-07-2024,Rock,French,309834,8656757,India
+Track_304,Drake,Album_48,29-01-2024,Hip-Hop,Japanese,217648,2753114,Mexico
+Track_305,Drake,Album_166,17-07-2024,R&B,Portuguese,143105,9365805,South Korea
+Track_306,BTS,Album_26,10-09-2024,EDM,German,128914,3075143,USA
+Track_307,Taylor Swift,Album_111,07-08-2024,R&B,Korean,319823,2507566,USA
+Track_308,Ed Sheeran,Album_60,28-06-2024,Indie,Japanese,228665,7165335,Japan
+Track_309,BTS,Album_121,09-03-2024,Rock,Korean,196034,3339479,Germany
+Track_310,BTS,Album_63,08-10-2024,EDM,Hindi,266122,6656960,Japan
+Track_311,Bad Bunny,Album_199,05-07-2024,Pop,English,286902,1222146,India
+Track_312,Billie Eilish,Album_89,16-09-2024,Hip-Hop,Spanish,355844,8550311,South Korea
+Track_313,Shakira,Album_21,14-03-2024,EDM,Spanish,332111,4230924,UK
+Track_314,Shakira,Album_152,10-04-2024,Reggae,German,271376,4598424,Germany
+Track_315,Taylor Swift,Album_194,10-11-2024,Classical,German,121159,3118708,UK
+Track_316,Ariana Grande,Album_113,06-11-2024,Reggae,Portuguese,271856,7818754,India
+Track_317,Shakira,Album_6,16-02-2024,Classical,Spanish,121516,4055281,India
+Track_318,BTS,Album_110,14-08-2024,Indie,French,138616,2748110,India
+Track_319,Bad Bunny,Album_134,04-01-2024,Indie,English,218030,6628180,USA
+Track_320,Ed Sheeran,Album_172,27-03-2024,Rock,Hindi,197529,2492535,UK
+Track_321,BTS,Album_191,29-02-2024,Reggae,German,229280,4528746,South Korea
+Track_322,The Weeknd,Album_117,14-12-2024,R&B,Spanish,295865,810727,Brazil
+Track_323,Bad Bunny,Album_17,03-10-2024,R&B,German,171580,1676579,Brazil
+Track_324,BTS,Album_105,10-02-2024,R&B,French,232045,9812058,Canada
+Track_325,Drake,Album_79,25-01-2024,Reggae,German,239348,2183498,Mexico
+Track_326,BTS,Album_92,08-08-2024,Jazz,Korean,235730,9458499,Canada
+Track_327,Ariana Grande,Album_49,09-04-2024,Hip-Hop,German,259848,5799940,South Korea
+Track_328,The Weeknd,Album_86,17-08-2024,EDM,Portuguese,196012,4004107,Germany
+Track_329,Eminem,Album_76,31-10-2024,Pop,Portuguese,272351,2942358,France
+Track_330,The Weeknd,Album_125,30-12-2024,Reggae,Spanish,254202,2060408,UK
+Track_331,Taylor Swift,Album_56,13-06-2024,Jazz,Portuguese,272801,9514894,USA
+Track_332,Taylor Swift,Album_22,31-01-2024,Indie,Korean,253582,4793512,Canada
+Track_333,Taylor Swift,Album_21,31-05-2024,Classical,Japanese,355917,8550819,South Korea
+Track_334,Billie Eilish,Album_56,01-01-2024,Hip-Hop,English,297117,8401086,Germany
+Track_335,BTS,Album_19,24-06-2024,Classical,English,286291,121117,Germany
+Track_336,Eminem,Album_161,08-05-2024,R&B,French,219515,746674,Mexico
+Track_337,Ed Sheeran,Album_186,30-07-2024,Pop,Portuguese,354922,3048696,France
+Track_338,Ed Sheeran,Album_123,30-01-2024,EDM,Japanese,309842,9140170,France
+Track_339,The Weeknd,Album_10,06-08-2024,Pop,Korean,253687,5127527,India
+Track_340,Ed Sheeran,Album_87,09-03-2024,Jazz,English,137722,7603242,Japan
+Track_341,Bad Bunny,Album_187,17-05-2024,Hip-Hop,French,190876,5547947,Canada
+Track_342,Ariana Grande,Album_192,06-10-2024,Rock,Portuguese,223697,6269638,India
+Track_343,Eminem,Album_183,19-11-2024,R&B,Korean,152226,6487835,France
+Track_344,BTS,Album_38,10-05-2024,Pop,Spanish,326910,8031399,Mexico
+Track_345,Eminem,Album_108,20-04-2024,Classical,French,192202,4543784,UK
+Track_346,BTS,Album_174,19-02-2024,Jazz,French,206729,6633052,Canada
+Track_347,BTS,Album_184,26-12-2024,Indie,English,128035,6413503,Japan
+Track_348,The Weeknd,Album_147,04-11-2024,EDM,Spanish,212094,8988441,Germany
+Track_349,Shakira,Album_157,22-04-2024,Indie,Spanish,210463,6410410,France
+Track_350,Ed Sheeran,Album_169,25-08-2024,Hip-Hop,Portuguese,241796,988314,Germany
+Track_351,Billie Eilish,Album_59,30-11-2024,Classical,French,316608,6278102,USA
+Track_352,Taylor Swift,Album_111,26-06-2024,Jazz,Hindi,275938,3013998,Japan
+Track_353,Eminem,Album_89,21-07-2024,Indie,Portuguese,336669,5112365,Brazil
+Track_354,Drake,Album_56,01-05-2024,EDM,English,194176,2696986,Canada
+Track_355,Billie Eilish,Album_15,14-11-2024,Jazz,Japanese,210143,9459088,India
+Track_356,Shakira,Album_102,07-03-2024,Rock,German,132853,6142374,India
+Track_357,Eminem,Album_117,07-01-2024,Pop,Japanese,154735,9004192,India
+Track_358,The Weeknd,Album_82,03-04-2024,Jazz,German,170186,8713095,Mexico
+Track_359,The Weeknd,Album_44,14-02-2024,Hip-Hop,Spanish,347293,3343268,Mexico
+Track_360,Ariana Grande,Album_90,30-07-2024,Classical,Portuguese,172732,9158984,France
+Track_361,Shakira,Album_171,15-06-2024,EDM,English,285067,6455764,Brazil
+Track_362,Billie Eilish,Album_183,16-05-2024,Country,German,146715,214591,Brazil
+Track_363,Shakira,Album_3,09-02-2024,Hip-Hop,English,145270,1475485,Brazil
+Track_364,Eminem,Album_88,08-04-2024,Classical,English,199753,4644927,Mexico
+Track_365,BTS,Album_134,06-07-2024,Rock,Portuguese,182912,4840517,Canada
+Track_366,BTS,Album_50,27-09-2024,Jazz,German,143627,9074279,USA
+Track_367,Drake,Album_38,21-05-2024,Hip-Hop,French,131113,6907723,Germany
+Track_368,Bad Bunny,Album_181,21-03-2024,Reggae,German,339985,6002907,Germany
+Track_369,Billie Eilish,Album_136,24-12-2024,Rock,English,191483,4280390,Brazil
+Track_370,Ed Sheeran,Album_59,18-01-2024,Country,Hindi,241233,8390293,Germany
+Track_371,Drake,Album_187,20-11-2024,Rock,Portuguese,318537,2168121,UK
+Track_372,Billie Eilish,Album_165,10-11-2024,Rock,German,154034,5924084,Canada
+Track_373,BTS,Album_199,23-08-2024,Reggae,Japanese,177483,3093495,Germany
+Track_374,The Weeknd,Album_101,10-10-2024,Country,Korean,323906,6244887,UK
+Track_375,The Weeknd,Album_11,13-10-2024,Jazz,Spanish,124350,3544421,UK
+Track_376,Ed Sheeran,Album_86,22-10-2024,Indie,German,225121,1607445,South Korea
+Track_377,BTS,Album_168,03-02-2024,Country,French,277980,3334153,Japan
+Track_378,Drake,Album_181,26-09-2024,Indie,Korean,324814,1696171,USA
+Track_379,Ariana Grande,Album_155,10-07-2024,Pop,French,121876,2793492,India
+Track_380,Bad Bunny,Album_12,21-02-2024,R&B,Spanish,182941,5672218,Canada
+Track_381,Taylor Swift,Album_171,13-11-2024,R&B,English,273177,699413,USA
+Track_382,BTS,Album_92,25-02-2024,Hip-Hop,French,300414,8006077,UK
+Track_383,Taylor Swift,Album_114,01-02-2024,Reggae,Portuguese,146094,4975139,France
+Track_384,Drake,Album_113,10-05-2024,EDM,Spanish,281636,1485291,South Korea
+Track_385,Billie Eilish,Album_192,07-05-2024,Indie,French,301095,2429449,USA
+Track_386,Shakira,Album_174,28-01-2024,Pop,German,130522,5968961,India
+Track_387,Taylor Swift,Album_135,07-05-2024,Rock,Japanese,188520,6033118,South Korea
+Track_388,Billie Eilish,Album_58,12-05-2024,Hip-Hop,Hindi,199260,2892299,Germany
+Track_389,Drake,Album_55,02-12-2024,Reggae,Japanese,216499,2354986,Japan
+Track_390,Billie Eilish,Album_45,13-09-2024,Country,Portuguese,303506,4439802,Japan
+Track_391,Drake,Album_157,16-04-2024,Indie,German,159994,456308,Japan
+Track_392,Ariana Grande,Album_189,07-03-2024,R&B,Spanish,145960,9766769,Brazil
+Track_393,Taylor Swift,Album_29,03-07-2024,Hip-Hop,Japanese,244936,9481962,Germany
+Track_394,Bad Bunny,Album_66,04-03-2024,R&B,Portuguese,213995,9532341,Germany
+Track_395,Taylor Swift,Album_102,23-04-2024,Country,French,358231,5850716,South Korea
+Track_396,Drake,Album_20,16-02-2024,R&B,Japanese,319708,6406898,UK
+Track_397,Ed Sheeran,Album_104,03-12-2024,EDM,Hindi,225418,4669407,Canada
+Track_398,The Weeknd,Album_165,07-08-2024,EDM,English,275850,1014709,Japan
+Track_399,Ed Sheeran,Album_182,16-09-2024,R&B,French,148440,3919540,Germany
+Track_400,Bad Bunny,Album_127,09-04-2024,Rock,Spanish,268435,5339212,Germany
+Track_401,Billie Eilish,Album_147,06-05-2024,Rock,Japanese,317449,5316449,France
+Track_402,Bad Bunny,Album_113,29-06-2024,Pop,English,316492,1582293,Mexico
+Track_403,The Weeknd,Album_58,21-05-2024,Jazz,Spanish,189175,6358035,Canada
+Track_404,Ariana Grande,Album_29,01-03-2024,EDM,French,227381,9727572,Mexico
+Track_405,Ed Sheeran,Album_24,19-01-2024,R&B,Korean,186275,2471096,France
+Track_406,Eminem,Album_151,28-11-2024,Indie,Portuguese,294511,434735,Brazil
+Track_407,Shakira,Album_101,28-07-2024,Classical,Spanish,249613,7721269,South Korea
+Track_408,Ariana Grande,Album_88,02-06-2024,Pop,Korean,163073,9121989,South Korea
+Track_409,The Weeknd,Album_37,01-04-2024,Classical,German,204252,5555022,France
+Track_410,Eminem,Album_20,25-08-2024,Pop,English,295498,4030469,India
+Track_411,Shakira,Album_132,11-10-2024,Indie,German,294102,2303888,Canada
+Track_412,Drake,Album_36,06-10-2024,Reggae,Japanese,146266,8645142,Mexico
+Track_413,The Weeknd,Album_187,04-12-2024,Indie,Hindi,195444,4593945,USA
+Track_414,Shakira,Album_178,28-10-2024,Rock,Korean,215956,9149070,South Korea
+Track_415,Bad Bunny,Album_194,21-10-2024,Country,Korean,140675,9748144,USA
+Track_416,Bad Bunny,Album_42,16-11-2024,Rock,Portuguese,256508,8000175,Brazil
+Track_417,Ed Sheeran,Album_42,30-01-2024,R&B,Portuguese,147183,118120,Mexico
+Track_418,The Weeknd,Album_138,10-01-2024,Jazz,Portuguese,350162,7157334,UK
+Track_419,Drake,Album_85,31-05-2024,Indie,Spanish,197707,3443314,India
+Track_420,Billie Eilish,Album_86,26-10-2024,Pop,Spanish,214674,7353184,South Korea
+Track_421,Eminem,Album_109,23-06-2024,Hip-Hop,English,295237,1366195,India
+Track_422,Eminem,Album_139,24-05-2024,R&B,German,283425,3626187,USA
+Track_423,BTS,Album_76,06-11-2024,Hip-Hop,Hindi,279822,2773329,USA
+Track_424,Drake,Album_64,19-12-2024,Hip-Hop,French,286480,8514424,France
+Track_425,BTS,Album_35,06-09-2024,R&B,German,195239,74528,Brazil
+Track_426,Ariana Grande,Album_26,25-03-2024,Country,Hindi,316081,7522214,Mexico
+Track_427,Ed Sheeran,Album_110,14-09-2024,Country,Hindi,233808,1048531,Canada
+Track_428,Taylor Swift,Album_170,24-09-2024,Country,Japanese,148063,7017512,Japan
+Track_429,Drake,Album_130,05-08-2024,Country,French,322273,8753981,Brazil
+Track_430,BTS,Album_124,13-05-2024,Indie,French,146061,8699870,Japan
+Track_431,Taylor Swift,Album_159,10-09-2024,EDM,Portuguese,226542,9320705,India
+Track_432,Shakira,Album_143,12-02-2024,Indie,Japanese,294330,8697935,UK
+Track_433,Ariana Grande,Album_136,26-10-2024,Pop,French,259596,9239080,Brazil
+Track_434,Billie Eilish,Album_136,16-11-2024,R&B,Hindi,221010,3796590,South Korea
+Track_435,Billie Eilish,Album_123,26-05-2024,Jazz,German,280156,5034202,Canada
+Track_436,Shakira,Album_195,28-12-2024,Country,English,125408,5641765,Japan
+Track_437,Shakira,Album_197,19-09-2024,R&B,German,199776,5948273,India
+Track_438,Ed Sheeran,Album_42,20-02-2024,Rock,Hindi,182045,9854134,Mexico
+Track_439,Billie Eilish,Album_21,18-02-2024,Indie,French,346119,9218954,Japan
+Track_440,Drake,Album_145,27-10-2024,Country,Portuguese,270861,292337,Mexico
+Track_441,BTS,Album_188,15-03-2024,Jazz,English,210922,5759132,Germany
+Track_442,Ed Sheeran,Album_10,05-09-2024,Pop,Korean,163774,129412,Canada
+Track_443,Bad Bunny,Album_73,04-02-2024,Classical,Portuguese,168674,9357690,Brazil
+Track_444,The Weeknd,Album_18,12-03-2024,Jazz,Spanish,126411,1883844,USA
+Track_445,Drake,Album_30,01-09-2024,Reggae,Spanish,125911,9615922,India
+Track_446,BTS,Album_116,24-08-2024,Reggae,English,341094,9144572,UK
+Track_447,The Weeknd,Album_45,20-08-2024,EDM,Portuguese,324228,7987515,France
+Track_448,The Weeknd,Album_52,04-06-2024,Country,Korean,154898,2402858,France
+Track_449,Shakira,Album_142,12-06-2024,Jazz,Portuguese,329405,7287613,France
+Track_450,Eminem,Album_142,07-05-2024,Country,Japanese,245509,4119374,Brazil
+Track_451,Shakira,Album_149,02-12-2024,EDM,Japanese,235301,8763717,Mexico
+Track_452,Bad Bunny,Album_168,13-01-2024,Indie,Korean,129575,9167887,Canada
+Track_453,Drake,Album_182,31-10-2024,Rock,Spanish,265926,5928949,Germany
+Track_454,Eminem,Album_20,27-05-2024,Pop,Hindi,247857,5783678,South Korea
+Track_455,The Weeknd,Album_151,08-12-2024,Pop,German,240035,5956045,India
+Track_456,Bad Bunny,Album_22,27-08-2024,Pop,Japanese,281634,7749294,Mexico
+Track_457,BTS,Album_4,31-01-2024,Rock,Portuguese,194432,272081,Germany
+Track_458,Bad Bunny,Album_18,28-07-2024,R&B,Korean,313827,5667368,Canada
+Track_459,Billie Eilish,Album_198,15-09-2024,Reggae,Portuguese,247774,277220,UK
+Track_460,The Weeknd,Album_188,03-02-2024,Country,German,173254,8652000,USA
+Track_461,Drake,Album_153,07-01-2024,Hip-Hop,Hindi,308561,4721684,South Korea
+Track_462,Ed Sheeran,Album_138,10-12-2024,EDM,English,273436,6154265,USA
+Track_463,Bad Bunny,Album_17,14-11-2024,Classical,German,144476,2021241,USA
+Track_464,Drake,Album_12,18-08-2024,R&B,Korean,184990,4775984,USA
+Track_465,Bad Bunny,Album_151,08-09-2024,Country,Portuguese,170971,3907415,Brazil
+Track_466,BTS,Album_157,16-09-2024,Reggae,English,153658,7415273,UK
+Track_467,BTS,Album_191,31-10-2024,Pop,Japanese,159404,6300777,Canada
+Track_468,Taylor Swift,Album_86,08-01-2024,Jazz,French,293743,2008272,Mexico
+Track_469,Ed Sheeran,Album_134,07-08-2024,EDM,Hindi,306733,9243371,UK
+Track_470,BTS,Album_146,24-01-2024,Pop,French,337983,8854987,Canada
+Track_471,The Weeknd,Album_181,01-12-2024,Pop,German,194879,3612322,USA
+Track_472,Ed Sheeran,Album_26,20-05-2024,Country,French,303856,1451021,USA
+Track_473,The Weeknd,Album_107,27-10-2024,Reggae,Spanish,294891,3505910,USA
+Track_474,Ed Sheeran,Album_74,25-03-2024,Country,Korean,283577,6685815,South Korea
+Track_475,Drake,Album_25,21-09-2024,EDM,Japanese,182283,5810816,USA
+Track_476,Bad Bunny,Album_155,06-08-2024,Country,Korean,218078,5836203,UK
+Track_477,Eminem,Album_96,29-04-2024,Jazz,Portuguese,159647,6578007,Mexico
+Track_478,Billie Eilish,Album_180,16-12-2024,Reggae,Hindi,135720,3514735,UK
+Track_479,Ariana Grande,Album_171,25-11-2024,Country,English,273100,5444564,South Korea
+Track_480,Shakira,Album_103,30-08-2024,Reggae,Korean,260474,1608506,Mexico
+Track_481,Eminem,Album_193,02-01-2024,Indie,Spanish,354555,6462081,South Korea
+Track_482,BTS,Album_179,03-08-2024,Hip-Hop,Hindi,280672,3661186,Japan
+Track_483,Billie Eilish,Album_170,09-09-2024,Rock,German,276710,5229804,UK
+Track_484,The Weeknd,Album_30,01-04-2024,R&B,Japanese,151438,297639,UK
+Track_485,Ed Sheeran,Album_93,16-02-2024,Country,Japanese,204061,4406072,UK
+Track_486,Ariana Grande,Album_74,22-02-2024,Jazz,Korean,197084,6743950,Brazil
+Track_487,The Weeknd,Album_1,15-12-2024,Rock,Portuguese,347489,6293715,UK
+Track_488,BTS,Album_90,04-01-2024,Hip-Hop,Portuguese,330135,5054176,USA
+Track_489,BTS,Album_46,23-07-2024,Reggae,Portuguese,286753,4910866,India
+Track_490,Drake,Album_119,06-04-2024,Jazz,Portuguese,215973,2840966,UK
+Track_491,Ariana Grande,Album_107,28-08-2024,Country,Hindi,324812,8144294,UK
+Track_492,Drake,Album_97,11-10-2024,Country,Japanese,275713,3170006,Germany
+Track_493,The Weeknd,Album_164,03-06-2024,Jazz,Hindi,219660,8776328,India
+Track_494,Ariana Grande,Album_139,07-02-2024,Classical,English,186663,5260146,Germany
+Track_495,Eminem,Album_136,08-10-2024,Jazz,English,129074,8334300,UK
+Track_496,Ed Sheeran,Album_20,19-06-2024,Reggae,Korean,204394,2550111,UK
+Track_497,Drake,Album_47,23-07-2024,Classical,Korean,165961,9831320,Japan
+Track_498,Eminem,Album_65,05-05-2024,Jazz,Portuguese,132034,1602997,USA
+Track_499,Taylor Swift,Album_31,07-08-2024,Indie,French,274852,2323834,Brazil
+Track_500,Shakira,Album_56,30-06-2024,Rock,German,241481,6508391,Mexico
+Track_501,Bad Bunny,Album_33,30-05-2024,Hip-Hop,Portuguese,333776,5697900,Japan
+Track_502,Eminem,Album_34,07-06-2024,Classical,Portuguese,293081,8439792,France
+Track_503,BTS,Album_179,05-08-2024,Hip-Hop,Hindi,241084,8419610,South Korea
+Track_504,BTS,Album_87,11-10-2024,Indie,French,193879,3533123,Japan
+Track_505,The Weeknd,Album_125,07-12-2024,Reggae,French,211590,8639711,Japan
+Track_506,Ed Sheeran,Album_36,20-12-2024,R&B,Portuguese,270286,5893301,Canada
+Track_507,The Weeknd,Album_52,21-11-2024,Jazz,Spanish,135117,9929375,UK
+Track_508,The Weeknd,Album_160,13-03-2024,Indie,German,209743,588845,Mexico
+Track_509,Drake,Album_76,24-09-2024,Jazz,French,197229,5198843,Brazil
+Track_510,Drake,Album_177,15-09-2024,EDM,Japanese,123250,5725914,Brazil
+Track_511,Drake,Album_22,02-02-2024,Indie,Hindi,281971,2965421,India
+Track_512,Bad Bunny,Album_5,12-02-2024,Classical,Spanish,162995,1271208,Brazil
+Track_513,Bad Bunny,Album_164,19-11-2024,Hip-Hop,Portuguese,159439,9534553,India
+Track_514,Eminem,Album_151,17-05-2024,Classical,Hindi,248811,7742989,UK
+Track_515,Shakira,Album_99,19-01-2024,Jazz,English,208682,6268331,India
+Track_516,Bad Bunny,Album_180,23-05-2024,Rock,Hindi,181999,8365444,Japan
+Track_517,Taylor Swift,Album_22,21-08-2024,Rock,Korean,262516,1693997,Canada
+Track_518,The Weeknd,Album_22,28-10-2024,EDM,French,322046,5076029,Japan
+Track_519,Shakira,Album_55,06-08-2024,Reggae,German,292423,1162191,France
+Track_520,Billie Eilish,Album_79,06-06-2024,EDM,Portuguese,133696,3591365,Mexico
+Track_521,Ariana Grande,Album_49,30-08-2024,Classical,English,129638,8762054,UK
+Track_522,Billie Eilish,Album_22,02-09-2024,Indie,Hindi,254176,1148463,UK
+Track_523,Ed Sheeran,Album_129,22-12-2024,Jazz,Hindi,185102,6028755,Japan
+Track_524,Ed Sheeran,Album_192,10-04-2024,Indie,Hindi,213425,5542324,South Korea
+Track_525,Drake,Album_55,29-04-2024,Hip-Hop,Japanese,318466,8306646,Brazil
+Track_526,BTS,Album_142,03-03-2024,Rock,Korean,194916,3961718,USA
+Track_527,Shakira,Album_163,21-08-2024,Rock,Spanish,325262,4128306,France
+Track_528,Eminem,Album_63,10-10-2024,Jazz,Spanish,242910,8062731,South Korea
+Track_529,BTS,Album_62,09-07-2024,Hip-Hop,English,265307,6084351,India
+Track_530,The Weeknd,Album_102,31-03-2024,Reggae,English,164274,1736749,Japan
+Track_531,Ariana Grande,Album_81,17-12-2024,Indie,Portuguese,164384,2166117,USA
+Track_532,Drake,Album_156,30-03-2024,R&B,Japanese,306894,6355079,Mexico
+Track_533,Billie Eilish,Album_51,26-04-2024,Pop,Japanese,124630,51107,Canada
+Track_534,BTS,Album_136,24-09-2024,Hip-Hop,Korean,203952,2856090,Japan
+Track_535,Taylor Swift,Album_28,16-06-2024,Indie,Portuguese,228616,6232624,Brazil
+Track_536,Eminem,Album_139,23-04-2024,Country,French,247727,6457331,South Korea
+Track_537,BTS,Album_50,01-05-2024,Reggae,Portuguese,315479,205986,Japan
+Track_538,The Weeknd,Album_91,16-06-2024,Hip-Hop,German,321020,6985233,France
+Track_539,Billie Eilish,Album_96,05-03-2024,R&B,English,257731,6929739,USA
+Track_540,Taylor Swift,Album_52,06-12-2024,Indie,German,312343,2430523,USA
+Track_541,Ariana Grande,Album_119,30-11-2024,Country,Korean,157353,9509498,France
+Track_542,Bad Bunny,Album_143,04-08-2024,Pop,German,342557,7380043,Japan
+Track_543,BTS,Album_17,23-07-2024,Indie,Hindi,252028,1265285,UK
+Track_544,Ariana Grande,Album_59,13-05-2024,Jazz,Portuguese,281851,2770360,Mexico
+Track_545,Ed Sheeran,Album_197,31-03-2024,Pop,French,348984,4852210,Germany
+Track_546,Taylor Swift,Album_74,24-02-2024,Jazz,Portuguese,219879,7538976,Brazil
+Track_547,Bad Bunny,Album_82,21-06-2024,Pop,French,263326,2261498,India
+Track_548,Billie Eilish,Album_191,09-03-2024,Country,Spanish,216223,5457981,Germany
+Track_549,Ed Sheeran,Album_188,12-09-2024,Country,German,293333,4760902,Japan
+Track_550,Ed Sheeran,Album_87,08-03-2024,EDM,English,281604,9552137,Brazil
+Track_551,Taylor Swift,Album_136,08-03-2024,R&B,English,280498,8397308,UK
+Track_552,The Weeknd,Album_102,22-05-2024,R&B,Spanish,237579,4386542,Japan
+Track_553,Drake,Album_163,02-01-2024,Country,Korean,194659,5812095,France
+Track_554,Bad Bunny,Album_163,14-01-2024,Rock,Korean,260021,8820201,Japan
+Track_555,BTS,Album_21,10-05-2024,Reggae,French,257256,8293398,Japan
+Track_556,Bad Bunny,Album_117,28-06-2024,Classical,English,285613,6524307,Brazil
+Track_557,Shakira,Album_47,16-09-2024,Hip-Hop,German,260802,3840469,Brazil
+Track_558,Ed Sheeran,Album_159,10-11-2024,Country,Korean,195654,7041053,Germany
+Track_559,BTS,Album_168,05-09-2024,Jazz,German,237101,9923060,South Korea
+Track_560,Drake,Album_136,14-09-2024,Jazz,German,308354,5744038,Germany
+Track_561,Taylor Swift,Album_148,25-09-2024,Indie,Korean,225366,4505245,France
+Track_562,Ariana Grande,Album_71,13-08-2024,Hip-Hop,Hindi,350776,6798230,USA
+Track_563,Bad Bunny,Album_143,11-10-2024,Pop,Spanish,138949,8502998,Germany
+Track_564,Ed Sheeran,Album_149,22-04-2024,Hip-Hop,English,256037,7393191,Brazil
+Track_565,The Weeknd,Album_89,15-04-2024,Rock,Spanish,290888,3185270,USA
+Track_566,The Weeknd,Album_56,04-09-2024,Hip-Hop,French,128037,9069692,Japan
+Track_567,Drake,Album_175,24-12-2024,Reggae,French,269806,5616719,France
+Track_568,Drake,Album_95,13-01-2024,Country,French,139760,5931025,Canada
+Track_569,The Weeknd,Album_96,07-12-2024,Jazz,Hindi,238677,4533539,France
+Track_570,The Weeknd,Album_19,11-09-2024,Hip-Hop,Japanese,276003,1160691,USA
+Track_571,Taylor Swift,Album_1,11-07-2024,Rock,Japanese,140205,4611738,South Korea
+Track_572,The Weeknd,Album_102,07-11-2024,Indie,English,303777,3121925,India
+Track_573,Taylor Swift,Album_84,01-09-2024,Hip-Hop,German,174809,2122725,Japan
+Track_574,Billie Eilish,Album_181,24-05-2024,Classical,German,164699,6322844,USA
+Track_575,Ed Sheeran,Album_83,26-06-2024,Indie,French,126957,851106,Japan
+Track_576,Ariana Grande,Album_67,27-07-2024,R&B,French,142206,9460004,India
+Track_577,Eminem,Album_140,11-07-2024,Pop,Hindi,252469,4658884,Brazil
+Track_578,BTS,Album_1,10-11-2024,Jazz,English,347129,3592484,France
+Track_579,Shakira,Album_161,18-02-2024,Jazz,Hindi,225850,9075962,Japan
+Track_580,The Weeknd,Album_29,16-06-2024,Rock,Korean,244976,7091891,South Korea
+Track_581,Ariana Grande,Album_62,05-08-2024,Pop,Portuguese,199115,1313426,Mexico
+Track_582,Eminem,Album_36,15-02-2024,Classical,Portuguese,294909,4430395,Mexico
+Track_583,Drake,Album_106,13-09-2024,Classical,French,326677,6831598,USA
+Track_584,Billie Eilish,Album_17,10-06-2024,Indie,Spanish,177301,6904296,France
+Track_585,Bad Bunny,Album_145,27-11-2024,Jazz,Hindi,293312,4402154,South Korea
+Track_586,Bad Bunny,Album_123,06-12-2024,EDM,Spanish,302752,7203464,USA
+Track_587,Ariana Grande,Album_63,27-06-2024,Pop,French,262658,611936,Mexico
+Track_588,The Weeknd,Album_116,30-08-2024,Classical,Spanish,307390,6667594,Mexico
+Track_589,BTS,Album_177,11-08-2024,Hip-Hop,English,245349,7098353,Japan
+Track_590,Bad Bunny,Album_140,12-05-2024,EDM,Portuguese,232275,6694860,USA
+Track_591,Eminem,Album_12,29-02-2024,R&B,French,185260,877673,France
+Track_592,Bad Bunny,Album_18,01-08-2024,Rock,Hindi,225813,259753,Mexico
+Track_593,Ed Sheeran,Album_45,24-08-2024,Reggae,English,143453,6254056,UK
+Track_594,The Weeknd,Album_38,22-07-2024,Pop,English,145782,6388031,South Korea
+Track_595,Billie Eilish,Album_66,21-04-2024,Reggae,Portuguese,201693,9961189,USA
+Track_596,BTS,Album_76,22-03-2024,Classical,Spanish,120772,9467543,France
+Track_597,BTS,Album_77,19-11-2024,Jazz,Japanese,157110,3734325,India
+Track_598,Eminem,Album_1,08-09-2024,R&B,French,282351,125740,South Korea
+Track_599,Ariana Grande,Album_85,02-08-2024,Hip-Hop,Hindi,186223,1613412,South Korea
+Track_600,Taylor Swift,Album_87,28-01-2024,Classical,French,218995,7351114,UK
+Track_601,Ariana Grande,Album_138,30-03-2024,Pop,English,172056,1644433,Japan
+Track_602,Bad Bunny,Album_12,08-08-2024,R&B,Spanish,308612,8276212,Germany
+Track_603,Ed Sheeran,Album_40,11-12-2024,Rock,Portuguese,358853,6049342,Mexico
+Track_604,Bad Bunny,Album_17,25-04-2024,R&B,French,358574,8575332,Japan
+Track_605,Billie Eilish,Album_24,02-10-2024,Jazz,Hindi,163239,5473789,Germany
+Track_606,Taylor Swift,Album_80,16-01-2024,Country,German,332354,4280523,UK
+Track_607,Taylor Swift,Album_163,27-12-2024,Classical,Korean,121015,3388388,Brazil
+Track_608,Eminem,Album_75,06-06-2024,Indie,Korean,122894,8438081,UK
+Track_609,Drake,Album_22,16-11-2024,Pop,Japanese,355151,4643856,India
+Track_610,Billie Eilish,Album_169,02-07-2024,Indie,Spanish,333825,6925016,Canada
+Track_611,Bad Bunny,Album_152,22-03-2024,Indie,Korean,259157,3899086,South Korea
+Track_612,Ed Sheeran,Album_12,25-09-2024,R&B,Hindi,156364,3377770,India
+Track_613,Ariana Grande,Album_111,22-09-2024,Pop,Portuguese,307393,1494711,South Korea
+Track_614,Taylor Swift,Album_26,30-01-2024,Rock,Japanese,300083,8063551,France
+Track_615,Ed Sheeran,Album_124,25-12-2024,R&B,Portuguese,200997,9818542,Japan
+Track_616,Taylor Swift,Album_115,12-05-2024,EDM,Korean,304013,4248922,Germany
+Track_617,Ed Sheeran,Album_166,05-02-2024,EDM,Hindi,204941,3583178,South Korea
+Track_618,Ed Sheeran,Album_91,29-06-2024,R&B,Spanish,137118,7176123,Brazil
+Track_619,Ariana Grande,Album_66,14-04-2024,Country,Portuguese,334019,3218254,Canada
+Track_620,The Weeknd,Album_120,28-11-2024,Reggae,Hindi,346118,3847275,Mexico
+Track_621,Taylor Swift,Album_51,23-04-2024,EDM,English,223137,7408486,Mexico
+Track_622,BTS,Album_11,25-11-2024,Classical,Spanish,134728,7130245,Brazil
+Track_623,Ariana Grande,Album_7,12-02-2024,Jazz,German,212593,4955550,USA
+Track_624,Drake,Album_200,16-07-2024,Rock,English,325128,4900643,South Korea
+Track_625,Eminem,Album_181,11-09-2024,Country,Korean,130252,472160,Brazil
+Track_626,Ariana Grande,Album_85,14-11-2024,Pop,French,140759,4561692,USA
+Track_627,The Weeknd,Album_70,07-01-2024,Rock,German,145680,820209,Japan
+Track_628,The Weeknd,Album_96,13-05-2024,Pop,Japanese,323402,4181889,France
+Track_629,Shakira,Album_17,29-07-2024,Country,Portuguese,128402,1503559,Mexico
+Track_630,Shakira,Album_84,05-05-2024,Reggae,English,148660,1762275,UK
+Track_631,Billie Eilish,Album_48,16-02-2024,Reggae,Spanish,353454,3540822,UK
+Track_632,Ed Sheeran,Album_119,27-11-2024,EDM,English,166002,9892920,Japan
+Track_633,BTS,Album_194,19-03-2024,Classical,Hindi,187460,1397750,Canada
+Track_634,Bad Bunny,Album_148,30-01-2024,Indie,Korean,157309,3491238,Japan
+Track_635,Billie Eilish,Album_138,18-02-2024,Classical,Korean,278437,1546686,USA
+Track_636,Taylor Swift,Album_176,02-02-2024,Classical,Japanese,138475,4119664,South Korea
+Track_637,Eminem,Album_111,12-12-2024,Classical,German,289985,7395252,South Korea
+Track_638,The Weeknd,Album_18,23-03-2024,Rock,Hindi,290244,2612404,South Korea
+Track_639,Shakira,Album_24,11-11-2024,EDM,Korean,303173,864870,France
+Track_640,Ed Sheeran,Album_130,02-09-2024,Hip-Hop,Spanish,134470,4263996,India
+Track_641,BTS,Album_107,25-10-2024,Indie,French,345539,4270199,USA
+Track_642,Ariana Grande,Album_198,15-02-2024,Classical,French,132241,6774274,UK
+Track_643,Taylor Swift,Album_78,26-12-2024,Country,German,152201,1308533,India
+Track_644,Eminem,Album_31,19-06-2024,EDM,English,247907,6820560,Canada
+Track_645,Ariana Grande,Album_174,11-01-2024,Hip-Hop,German,273318,7217946,France
+Track_646,Shakira,Album_39,14-09-2024,Pop,Japanese,245612,9849691,Canada
+Track_647,Taylor Swift,Album_60,10-06-2024,Pop,Spanish,216444,3449341,Canada
+Track_648,Eminem,Album_141,12-01-2024,Jazz,Hindi,125630,4096053,USA
+Track_649,Ed Sheeran,Album_55,23-07-2024,R&B,German,226018,5011677,Brazil
+Track_650,Drake,Album_60,08-12-2024,Country,English,123708,5565238,South Korea
+Track_651,The Weeknd,Album_188,08-08-2024,EDM,French,121962,9223497,Japan
+Track_652,Bad Bunny,Album_19,31-01-2024,Rock,Hindi,205498,232995,South Korea
+Track_653,Drake,Album_129,30-09-2024,Rock,French,240587,3379056,Brazil
+Track_654,Bad Bunny,Album_10,22-11-2024,Reggae,French,197961,1622452,France
+Track_655,Ariana Grande,Album_122,28-11-2024,Pop,Spanish,220014,8231076,South Korea
+Track_656,Ed Sheeran,Album_3,01-11-2024,Jazz,Japanese,325409,1207724,Germany
+Track_657,Drake,Album_115,14-04-2024,Country,Spanish,184176,9774023,Canada
+Track_658,BTS,Album_86,14-05-2024,Reggae,Korean,250828,6616355,USA
+Track_659,Ariana Grande,Album_73,24-08-2024,Jazz,German,352714,3518020,Germany
+Track_660,Bad Bunny,Album_162,14-07-2024,Rock,German,356645,7785160,Brazil
+Track_661,Eminem,Album_166,21-06-2024,Pop,German,280070,1835471,Canada
+Track_662,Bad Bunny,Album_12,20-07-2024,Rock,English,121138,5390197,France
+Track_663,Bad Bunny,Album_191,13-03-2024,R&B,English,306425,259901,France
+Track_664,Bad Bunny,Album_34,25-07-2024,Hip-Hop,Korean,312936,5640186,USA
+Track_665,Taylor Swift,Album_18,18-02-2024,Hip-Hop,Spanish,313033,4945360,Mexico
+Track_666,Bad Bunny,Album_108,28-11-2024,Jazz,English,165619,1389240,Canada
+Track_667,Taylor Swift,Album_31,12-06-2024,Reggae,English,330106,3055029,USA
+Track_668,Ed Sheeran,Album_139,22-03-2024,Classical,French,292619,8540629,Brazil
+Track_669,BTS,Album_36,11-11-2024,Indie,German,140825,5294428,UK
+Track_670,Shakira,Album_76,05-02-2024,Reggae,German,288686,4866543,Germany
+Track_671,BTS,Album_42,10-08-2024,Rock,Korean,200196,9160454,Canada
+Track_672,Taylor Swift,Album_146,03-06-2024,Reggae,Korean,291888,3888167,USA
+Track_673,BTS,Album_83,04-12-2024,Jazz,German,235862,2656636,Japan
+Track_674,The Weeknd,Album_117,31-10-2024,Rock,Spanish,138356,7199365,Brazil
+Track_675,Drake,Album_60,10-05-2024,EDM,Spanish,306703,7737770,Mexico
+Track_676,Taylor Swift,Album_34,13-02-2024,Classical,Spanish,259414,6254397,Germany
+Track_677,Bad Bunny,Album_20,27-09-2024,Pop,English,176227,6151428,USA
+Track_678,Eminem,Album_56,05-04-2024,Classical,French,195068,4713509,Canada
+Track_679,Ariana Grande,Album_188,20-09-2024,Country,English,197899,9722224,UK
+Track_680,Bad Bunny,Album_58,18-11-2024,Reggae,English,196400,4201709,France
+Track_681,Eminem,Album_63,09-06-2024,Classical,Portuguese,339994,9938115,UK
+Track_682,Eminem,Album_72,22-11-2024,Hip-Hop,Japanese,153476,9792016,Japan
+Track_683,Billie Eilish,Album_69,14-02-2024,Reggae,German,181114,8145886,Japan
+Track_684,Eminem,Album_7,01-06-2024,Classical,Japanese,321127,9487263,UK
+Track_685,The Weeknd,Album_70,15-05-2024,Reggae,Spanish,323860,2068135,South Korea
+Track_686,Bad Bunny,Album_168,06-10-2024,Reggae,English,149520,3896185,Brazil
+Track_687,Billie Eilish,Album_70,22-11-2024,R&B,Spanish,223494,7787273,UK
+Track_688,Shakira,Album_158,16-07-2024,EDM,Portuguese,133620,4960892,USA
+Track_689,Taylor Swift,Album_4,08-05-2024,Classical,Hindi,216909,5703426,Brazil
+Track_690,Eminem,Album_146,09-05-2024,R&B,Spanish,178787,6255353,UK
+Track_691,Drake,Album_185,04-04-2024,Classical,Japanese,205472,4789187,Canada
+Track_692,Drake,Album_129,07-03-2024,R&B,German,229511,6642255,India
+Track_693,BTS,Album_93,31-03-2024,Reggae,Spanish,199735,1762374,France
+Track_694,Drake,Album_51,06-04-2024,Country,Japanese,356952,7764446,Brazil
+Track_695,The Weeknd,Album_165,11-03-2024,Hip-Hop,English,330020,3201280,USA
+Track_696,Ed Sheeran,Album_195,20-05-2024,Indie,Spanish,166180,8848111,Brazil
+Track_697,Bad Bunny,Album_5,26-09-2024,R&B,French,181192,5303831,UK
+Track_698,Shakira,Album_44,28-03-2024,Jazz,German,246185,9680071,Canada
+Track_699,Drake,Album_189,19-09-2024,Indie,French,169754,8752478,Mexico
+Track_700,Bad Bunny,Album_176,13-12-2024,Pop,French,298635,1697977,Japan
+Track_701,Billie Eilish,Album_88,16-08-2024,R&B,Spanish,199024,7988884,Mexico
+Track_702,BTS,Album_85,26-02-2024,Rock,Hindi,293750,819147,Canada
+Track_703,Bad Bunny,Album_181,24-02-2024,EDM,Japanese,180533,1230321,Canada
+Track_704,Eminem,Album_80,05-06-2024,Indie,Spanish,316252,2358094,Japan
+Track_705,Drake,Album_95,12-01-2024,EDM,Korean,312040,1131672,Canada
+Track_706,Shakira,Album_171,14-07-2024,R&B,French,303806,9686720,South Korea
+Track_707,BTS,Album_172,15-05-2024,Jazz,Hindi,131933,7870757,Germany
+Track_708,Ariana Grande,Album_107,07-04-2024,Rock,Portuguese,212234,1237036,France
+Track_709,Shakira,Album_77,05-03-2024,R&B,English,305382,5523107,India
+Track_710,Drake,Album_99,06-06-2024,Jazz,Hindi,353950,3669259,France
+Track_711,Bad Bunny,Album_129,14-06-2024,Rock,Korean,240725,8264871,South Korea
+Track_712,Ed Sheeran,Album_171,04-01-2024,Country,Portuguese,204015,4341684,Japan
+Track_713,Ariana Grande,Album_72,16-03-2024,Jazz,Spanish,349779,9876895,France
+Track_714,Eminem,Album_195,16-09-2024,Classical,Korean,167025,1964242,Brazil
+Track_715,Ed Sheeran,Album_22,30-07-2024,Jazz,Japanese,231642,3687864,UK
+Track_716,Taylor Swift,Album_113,25-02-2024,Reggae,Spanish,307452,7277099,USA
+Track_717,BTS,Album_117,23-07-2024,Jazz,Japanese,285663,390539,India
+Track_718,Taylor Swift,Album_116,17-08-2024,Indie,French,302045,7779242,Japan
+Track_719,BTS,Album_43,09-11-2024,Indie,Korean,307985,4606270,Brazil
+Track_720,Taylor Swift,Album_112,21-09-2024,Hip-Hop,Portuguese,205324,2793325,Germany
+Track_721,The Weeknd,Album_1,21-02-2024,Rock,Japanese,187948,8446354,South Korea
+Track_722,Billie Eilish,Album_165,30-01-2024,Pop,Japanese,241566,2010281,Mexico
+Track_723,Shakira,Album_38,22-04-2024,Indie,Portuguese,190553,2806640,South Korea
+Track_724,Taylor Swift,Album_85,20-03-2024,Country,German,242005,9029187,India
+Track_725,Drake,Album_193,05-06-2024,Pop,Spanish,309500,6261607,Canada
+Track_726,Shakira,Album_50,13-06-2024,R&B,Korean,190090,4554062,Brazil
+Track_727,Ed Sheeran,Album_5,31-10-2024,Pop,Spanish,341776,4423436,Mexico
+Track_728,Ariana Grande,Album_196,29-10-2024,Hip-Hop,Spanish,200436,3296906,South Korea
+Track_729,Ed Sheeran,Album_138,29-02-2024,Reggae,Korean,344100,3782408,Brazil
+Track_730,Eminem,Album_200,14-01-2024,Pop,Hindi,170703,5782742,South Korea
+Track_731,Shakira,Album_144,04-11-2024,Indie,Spanish,259401,2644979,UK
+Track_732,The Weeknd,Album_44,22-05-2024,Jazz,Portuguese,297046,8564308,India
+Track_733,Ariana Grande,Album_182,14-10-2024,Indie,Korean,307051,7105306,UK
+Track_734,BTS,Album_183,03-05-2024,Reggae,Spanish,180214,5569677,Germany
+Track_735,Ariana Grande,Album_90,14-09-2024,EDM,German,198457,9904107,India
+Track_736,Ed Sheeran,Album_110,09-01-2024,Rock,German,316207,4829211,Canada
+Track_737,BTS,Album_10,18-05-2024,Jazz,Hindi,138318,8968499,USA
+Track_738,Ariana Grande,Album_187,06-08-2024,Reggae,Hindi,348730,8083117,South Korea
+Track_739,Drake,Album_15,15-06-2024,Country,Korean,198341,994911,UK
+Track_740,BTS,Album_30,22-03-2024,Jazz,Spanish,333399,2053013,Germany
+Track_741,BTS,Album_111,23-07-2024,Country,German,151972,2522107,Japan
+Track_742,Ariana Grande,Album_130,18-04-2024,R&B,Hindi,164617,5792018,Japan
+Track_743,The Weeknd,Album_156,10-05-2024,Classical,English,209821,984923,South Korea
+Track_744,Billie Eilish,Album_74,12-10-2024,EDM,Spanish,332375,3674423,Canada
+Track_745,Shakira,Album_198,03-02-2024,Hip-Hop,English,239685,5002266,Canada
+Track_746,Ariana Grande,Album_132,26-08-2024,Pop,Japanese,190703,4244271,South Korea
+Track_747,Drake,Album_118,15-08-2024,Reggae,Spanish,136699,7865012,France
+Track_748,Bad Bunny,Album_27,18-04-2024,Country,Portuguese,235446,2231595,Japan
+Track_749,Ed Sheeran,Album_52,19-01-2024,Indie,Portuguese,290017,5778536,Japan
+Track_750,Taylor Swift,Album_190,15-08-2024,Rock,Korean,162482,5294664,India
+Track_751,Drake,Album_7,09-06-2024,Rock,German,299774,4355660,Brazil
+Track_752,Drake,Album_168,08-05-2024,Indie,Korean,303376,6304256,Brazil
+Track_753,BTS,Album_122,15-02-2024,Reggae,Hindi,228672,6682687,France
+Track_754,Bad Bunny,Album_138,03-11-2024,EDM,Portuguese,151333,5393281,Mexico
+Track_755,Billie Eilish,Album_1,13-09-2024,EDM,Spanish,239021,92424,India
+Track_756,Ariana Grande,Album_167,12-04-2024,Indie,Spanish,333281,2881745,Mexico
+Track_757,Ariana Grande,Album_167,01-12-2024,Classical,English,340625,2393617,India
+Track_758,Eminem,Album_6,05-02-2024,Jazz,German,207290,3420000,Germany
+Track_759,Eminem,Album_138,02-05-2024,Rock,English,228755,9867022,Japan
+Track_760,BTS,Album_20,18-09-2024,Pop,Hindi,350565,9946089,Germany
+Track_761,Bad Bunny,Album_76,16-02-2024,Indie,French,253924,4969419,France
+Track_762,Taylor Swift,Album_91,05-04-2024,Reggae,Spanish,345725,3466556,Mexico
+Track_763,Bad Bunny,Album_133,28-04-2024,Pop,Hindi,197633,8204653,USA
+Track_764,Eminem,Album_76,16-03-2024,Country,Portuguese,139827,9649899,Germany
+Track_765,Ariana Grande,Album_71,02-06-2024,Classical,Japanese,273388,457171,India
+Track_766,Billie Eilish,Album_200,08-10-2024,Pop,Hindi,277654,5023438,Mexico
+Track_767,Taylor Swift,Album_41,16-09-2024,Country,German,264965,2265364,Brazil
+Track_768,BTS,Album_127,04-06-2024,Reggae,Spanish,148616,2510742,South Korea
+Track_769,Ed Sheeran,Album_51,11-03-2024,Reggae,Spanish,264769,3440773,Japan
+Track_770,Bad Bunny,Album_165,16-07-2024,Pop,Hindi,223984,4711155,Mexico
+Track_771,BTS,Album_110,22-12-2024,Country,English,335509,3840205,USA
+Track_772,Drake,Album_65,09-03-2024,Reggae,Korean,193986,4074702,USA
+Track_773,Ariana Grande,Album_87,01-02-2024,Jazz,Hindi,168841,3054220,France
+Track_774,Shakira,Album_185,22-12-2024,Hip-Hop,Hindi,358285,6267976,Germany
+Track_775,Shakira,Album_43,13-11-2024,EDM,English,167737,8665870,India
+Track_776,Ed Sheeran,Album_176,16-02-2024,Country,Spanish,303059,7032182,Brazil
+Track_777,Ed Sheeran,Album_6,26-05-2024,Classical,Hindi,320286,2549014,Canada
+Track_778,Shakira,Album_191,02-10-2024,Indie,Korean,162635,8173509,Germany
+Track_779,Shakira,Album_179,26-11-2024,EDM,Portuguese,181211,3202713,Canada
+Track_780,Taylor Swift,Album_10,22-11-2024,Hip-Hop,Hindi,229967,7832401,France
+Track_781,Ed Sheeran,Album_6,21-02-2024,Country,Spanish,170264,5883770,Japan
+Track_782,Shakira,Album_125,27-08-2024,EDM,Korean,323802,4611320,Mexico
+Track_783,Shakira,Album_147,09-12-2024,Classical,English,329378,6056712,UK
+Track_784,Drake,Album_190,24-05-2024,Reggae,Portuguese,233559,4830684,Germany
+Track_785,Billie Eilish,Album_172,24-10-2024,Classical,English,274536,1284252,South Korea
+Track_786,Shakira,Album_3,27-11-2024,R&B,Korean,148136,2621711,Japan
+Track_787,The Weeknd,Album_83,15-04-2024,R&B,French,219484,4582807,Brazil
+Track_788,Eminem,Album_42,04-06-2024,Pop,Japanese,357250,1445868,UK
+Track_789,Shakira,Album_171,21-04-2024,Rock,French,203073,5290147,Canada
+Track_790,Ariana Grande,Album_3,13-03-2024,Indie,Japanese,182335,3677561,Brazil
+Track_791,BTS,Album_61,29-04-2024,Hip-Hop,German,341950,8448374,Canada
+Track_792,Drake,Album_143,19-01-2024,Classical,German,344803,1387876,Japan
+Track_793,Ed Sheeran,Album_155,23-04-2024,Classical,German,177674,9347826,South Korea
+Track_794,Shakira,Album_31,17-01-2024,R&B,Portuguese,212532,9782567,Mexico
+Track_795,The Weeknd,Album_137,05-01-2024,Hip-Hop,Japanese,279440,9900622,France
+Track_796,Billie Eilish,Album_108,06-08-2024,Indie,Korean,204342,271782,Brazil
+Track_797,Shakira,Album_47,13-06-2024,Rock,English,231116,5695574,Germany
+Track_798,Eminem,Album_48,04-02-2024,Classical,Spanish,314642,8931851,Mexico
+Track_799,The Weeknd,Album_26,15-08-2024,EDM,Hindi,317554,225579,UK
+Track_800,Ariana Grande,Album_129,15-06-2024,Country,English,216338,2096151,India
+Track_801,Eminem,Album_21,27-01-2024,Jazz,English,123911,1321298,UK
+Track_802,Taylor Swift,Album_46,20-03-2024,Rock,Korean,231523,3082391,France
+Track_803,BTS,Album_162,01-08-2024,Reggae,Spanish,256006,2364491,Japan
+Track_804,The Weeknd,Album_149,15-07-2024,Reggae,Hindi,165286,2988062,Brazil
+Track_805,Taylor Swift,Album_6,19-02-2024,Country,Hindi,319090,4731554,Mexico
+Track_806,Shakira,Album_123,16-11-2024,Pop,German,309667,4449320,France
+Track_807,The Weeknd,Album_147,23-12-2024,Rock,Korean,200127,6212586,India
+Track_808,The Weeknd,Album_45,25-11-2024,R&B,Portuguese,268841,5556915,Canada
+Track_809,BTS,Album_170,17-11-2024,EDM,Spanish,140491,5849042,Japan
+Track_810,Ed Sheeran,Album_88,06-12-2024,Hip-Hop,French,169223,1334821,Brazil
+Track_811,Ariana Grande,Album_86,11-10-2024,Rock,Portuguese,195797,7383369,South Korea
+Track_812,Eminem,Album_27,18-06-2024,Hip-Hop,Portuguese,270685,2739412,Canada
+Track_813,BTS,Album_57,02-02-2024,Indie,Portuguese,203611,2906637,Germany
+Track_814,Taylor Swift,Album_195,20-11-2024,Pop,Korean,342878,2480234,USA
+Track_815,Billie Eilish,Album_175,20-10-2024,Country,Spanish,350629,8259407,South Korea
+Track_816,BTS,Album_195,19-08-2024,Hip-Hop,German,286544,3053700,South Korea
+Track_817,Bad Bunny,Album_82,14-07-2024,Classical,English,139943,9049112,India
+Track_818,Bad Bunny,Album_64,10-07-2024,Reggae,Hindi,211089,4886148,South Korea
+Track_819,Bad Bunny,Album_104,16-07-2024,EDM,English,222053,1615766,UK
+Track_820,BTS,Album_91,21-09-2024,Jazz,Spanish,151120,4953922,USA
+Track_821,Ed Sheeran,Album_116,02-08-2024,Rock,Hindi,138196,8026496,Mexico
+Track_822,Billie Eilish,Album_2,31-01-2024,Indie,Portuguese,206254,1438913,Japan
+Track_823,Bad Bunny,Album_192,25-05-2024,Country,Hindi,314197,6864501,Mexico
+Track_824,Taylor Swift,Album_48,07-07-2024,Rock,Korean,167679,7020551,Mexico
+Track_825,The Weeknd,Album_27,31-05-2024,Rock,Hindi,281696,1151702,India
+Track_826,Billie Eilish,Album_172,31-01-2024,EDM,English,286780,2505580,UK
+Track_827,Eminem,Album_156,15-06-2024,Pop,Portuguese,250693,6927165,UK
+Track_828,Shakira,Album_48,26-11-2024,Jazz,Japanese,187018,2154594,India
+Track_829,Taylor Swift,Album_194,31-08-2024,Hip-Hop,Hindi,174985,2667888,Japan
+Track_830,Shakira,Album_12,03-04-2024,EDM,German,195263,1963616,Brazil
+Track_831,Eminem,Album_14,13-06-2024,R&B,Hindi,328771,2751390,Brazil
+Track_832,Taylor Swift,Album_9,07-07-2024,EDM,French,148228,5110253,Germany
+Track_833,Ariana Grande,Album_92,03-03-2024,Pop,Korean,218094,7866341,India
+Track_834,Billie Eilish,Album_98,22-11-2024,Rock,German,318832,6381153,Brazil
+Track_835,BTS,Album_178,28-09-2024,Jazz,Spanish,354064,3069511,India
+Track_836,Ed Sheeran,Album_67,05-06-2024,Hip-Hop,Korean,277391,9948348,USA
+Track_837,Ed Sheeran,Album_1,13-04-2024,R&B,Korean,270907,5237492,India
+Track_838,The Weeknd,Album_153,17-07-2024,EDM,Spanish,120030,6252941,India
+Track_839,Shakira,Album_62,12-10-2024,R&B,German,163073,1300188,France
+Track_840,The Weeknd,Album_162,07-05-2024,Reggae,English,238297,7156437,Japan
+Track_841,Billie Eilish,Album_183,19-02-2024,Hip-Hop,French,282612,4610708,USA
+Track_842,Ariana Grande,Album_115,07-11-2024,R&B,French,189228,2544896,Brazil
+Track_843,Drake,Album_119,15-11-2024,Reggae,Hindi,295829,5553853,USA
+Track_844,Bad Bunny,Album_101,17-09-2024,R&B,Portuguese,264697,5175483,South Korea
+Track_845,Eminem,Album_14,14-05-2024,Jazz,German,165966,6557342,India
+Track_846,Bad Bunny,Album_39,19-07-2024,Jazz,Portuguese,132267,3347102,Germany
+Track_847,Ed Sheeran,Album_28,10-03-2024,Pop,Portuguese,229302,762300,South Korea
+Track_848,Taylor Swift,Album_127,20-04-2024,Indie,Korean,274504,2767656,USA
+Track_849,Ariana Grande,Album_7,26-02-2024,Hip-Hop,German,137617,6272296,Canada
+Track_850,Ariana Grande,Album_115,14-04-2024,Hip-Hop,Portuguese,182647,8818364,France
+Track_851,Shakira,Album_133,07-09-2024,Classical,German,157284,963004,France
+Track_852,Billie Eilish,Album_84,23-12-2024,Indie,Japanese,292478,9498704,Japan
+Track_853,The Weeknd,Album_120,03-02-2024,Reggae,German,263331,1768619,India
+Track_854,Ed Sheeran,Album_18,15-02-2024,Rock,Portuguese,279926,7253804,India
+Track_855,Taylor Swift,Album_50,14-05-2024,Reggae,Portuguese,132227,3077561,India
+Track_856,Drake,Album_191,19-07-2024,EDM,Portuguese,338339,4037828,India
+Track_857,The Weeknd,Album_122,04-03-2024,Country,German,347062,2388304,Mexico
+Track_858,Drake,Album_133,06-03-2024,Jazz,Portuguese,230255,6764014,Germany
+Track_859,Drake,Album_142,19-12-2024,Hip-Hop,French,265982,9502742,Mexico
+Track_860,Drake,Album_154,26-10-2024,Pop,Spanish,135378,7328740,South Korea
+Track_861,Billie Eilish,Album_12,07-01-2024,Classical,German,214401,5963384,Mexico
+Track_862,Eminem,Album_35,14-12-2024,Indie,Japanese,320232,6440386,UK
+Track_863,Bad Bunny,Album_118,10-10-2024,Country,Korean,296446,8984463,South Korea
+Track_864,Bad Bunny,Album_102,14-07-2024,Country,Portuguese,179005,2602067,Canada
+Track_865,Shakira,Album_75,26-06-2024,Reggae,Hindi,302306,9108266,South Korea
+Track_866,Bad Bunny,Album_113,21-11-2024,EDM,French,347311,2185677,USA
+Track_867,BTS,Album_154,15-09-2024,Reggae,French,273259,3731644,Germany
+Track_868,Bad Bunny,Album_106,15-07-2024,Jazz,English,336147,5270682,India
+Track_869,Shakira,Album_171,24-12-2024,Reggae,Hindi,283279,1325621,UK
+Track_870,Drake,Album_13,19-06-2024,R&B,Hindi,344893,5057514,UK
+Track_871,Drake,Album_194,09-12-2024,Pop,Japanese,283487,2474770,Germany
+Track_872,Ariana Grande,Album_31,06-07-2024,Rock,French,205462,5456193,Canada
+Track_873,Drake,Album_182,30-05-2024,Country,French,344384,6391841,UK
+Track_874,Billie Eilish,Album_172,20-02-2024,Rock,French,209340,5338075,UK
+Track_875,Ed Sheeran,Album_124,17-11-2024,Hip-Hop,Spanish,311388,7142928,France
+Track_876,Drake,Album_82,07-10-2024,R&B,Korean,328360,8545733,UK
+Track_877,Bad Bunny,Album_36,23-05-2024,Rock,Korean,305303,3377855,South Korea
+Track_878,Billie Eilish,Album_81,15-01-2024,Reggae,Portuguese,297208,4407482,France
+Track_879,Drake,Album_185,27-11-2024,Country,English,338231,8759007,USA
+Track_880,The Weeknd,Album_51,08-06-2024,Indie,German,308713,5861228,South Korea
+Track_881,Taylor Swift,Album_115,06-01-2024,Reggae,Portuguese,132260,8002668,Japan
+Track_882,BTS,Album_141,27-10-2024,Rock,Korean,299936,1705943,Canada
+Track_883,Drake,Album_137,09-12-2024,Classical,Hindi,241799,7340117,Mexico
+Track_884,Bad Bunny,Album_149,13-03-2024,Reggae,Spanish,305478,2120938,Brazil
+Track_885,Shakira,Album_54,18-06-2024,Rock,Spanish,145293,9018996,Mexico
+Track_886,The Weeknd,Album_138,12-06-2024,Jazz,Hindi,213592,6114825,Brazil
+Track_887,The Weeknd,Album_93,06-01-2024,R&B,Korean,128071,6736445,South Korea
+Track_888,Ariana Grande,Album_96,21-04-2024,Country,Japanese,195635,7647130,Germany
+Track_889,Ed Sheeran,Album_112,11-02-2024,Rock,Japanese,214721,2532293,UK
+Track_890,Eminem,Album_26,20-05-2024,Country,German,341378,9681650,Germany
+Track_891,BTS,Album_102,11-12-2024,Classical,English,143796,3336315,USA
+Track_892,Billie Eilish,Album_136,27-05-2024,Indie,Spanish,134608,5811940,Japan
+Track_893,Drake,Album_14,02-11-2024,Reggae,French,133817,5552868,Brazil
+Track_894,Ed Sheeran,Album_186,17-07-2024,Jazz,Portuguese,309487,5621711,USA
+Track_895,Ed Sheeran,Album_75,16-08-2024,Classical,Portuguese,182474,673292,France
+Track_896,Ariana Grande,Album_51,04-02-2024,Indie,Portuguese,330626,4242762,Japan
+Track_897,Eminem,Album_147,19-06-2024,R&B,Portuguese,159524,9386686,Germany
+Track_898,Ariana Grande,Album_49,15-10-2024,Reggae,Korean,329629,5750807,USA
+Track_899,Shakira,Album_33,07-06-2024,EDM,Portuguese,168001,6914232,USA
+Track_900,BTS,Album_179,02-01-2024,Country,Portuguese,282353,2079148,France
+Track_901,The Weeknd,Album_151,11-11-2024,Classical,Japanese,234083,543397,France
+Track_902,BTS,Album_66,23-06-2024,Classical,Korean,318178,4983620,Canada
+Track_903,Shakira,Album_26,10-10-2024,Jazz,Korean,171219,6233430,Mexico
+Track_904,Drake,Album_137,28-03-2024,Hip-Hop,French,280553,2827968,Canada
+Track_905,Eminem,Album_10,17-10-2024,Rock,German,335434,5175033,South Korea
+Track_906,Ariana Grande,Album_163,29-10-2024,Indie,Korean,286887,4963752,India
+Track_907,BTS,Album_180,08-06-2024,Jazz,French,306844,7920520,Japan
+Track_908,Ariana Grande,Album_136,07-06-2024,Classical,Japanese,197881,6083910,Mexico
+Track_909,Taylor Swift,Album_92,28-04-2024,EDM,Hindi,236256,4588940,UK
+Track_910,Eminem,Album_10,04-05-2024,Rock,Korean,358232,3998777,India
+Track_911,BTS,Album_193,28-03-2024,Indie,Spanish,294569,8890269,South Korea
+Track_912,Ed Sheeran,Album_10,02-02-2024,Reggae,German,359431,6793227,India
+Track_913,BTS,Album_47,16-04-2024,Indie,English,285071,6352146,Canada
+Track_914,BTS,Album_199,20-02-2024,Indie,Japanese,125747,4791363,Canada
+Track_915,Billie Eilish,Album_184,24-08-2024,Country,Spanish,143326,3689020,USA
+Track_916,The Weeknd,Album_40,10-08-2024,R&B,Spanish,228083,5144479,Brazil
+Track_917,Shakira,Album_70,15-02-2024,EDM,Portuguese,313547,6526845,South Korea
+Track_918,The Weeknd,Album_6,29-04-2024,Reggae,Hindi,285252,458635,Japan
+Track_919,The Weeknd,Album_182,07-06-2024,Jazz,Portuguese,315566,7073360,Brazil
+Track_920,Shakira,Album_149,12-08-2024,R&B,French,311519,8993609,Germany
+Track_921,Shakira,Album_104,29-06-2024,Pop,Spanish,309343,6178099,UK
+Track_922,BTS,Album_92,17-01-2024,EDM,Spanish,148035,4144437,India
+Track_923,Shakira,Album_3,01-03-2024,Indie,German,240057,5609411,USA
+Track_924,BTS,Album_4,19-01-2024,Pop,French,337547,1829129,India
+Track_925,Bad Bunny,Album_190,29-08-2024,Classical,German,349598,7711982,South Korea
+Track_926,Taylor Swift,Album_20,17-03-2024,Pop,French,236053,5049684,Canada
+Track_927,Ed Sheeran,Album_170,18-05-2024,Classical,Spanish,315698,4557506,Brazil
+Track_928,Billie Eilish,Album_71,29-07-2024,R&B,French,144288,9894209,Canada
+Track_929,Taylor Swift,Album_200,20-09-2024,Jazz,Spanish,230406,2539955,Germany
+Track_930,Billie Eilish,Album_9,01-02-2024,Hip-Hop,Korean,313844,7123873,Canada
+Track_931,Ariana Grande,Album_28,21-03-2024,EDM,English,131723,4075622,Germany
+Track_932,Ariana Grande,Album_27,30-01-2024,Indie,Korean,273543,7513234,USA
+Track_933,Bad Bunny,Album_12,02-05-2024,Jazz,Hindi,192012,3385782,Brazil
+Track_934,Billie Eilish,Album_55,28-11-2024,Hip-Hop,Korean,189087,2538661,Germany
+Track_935,Eminem,Album_116,07-11-2024,EDM,Hindi,296582,1290084,UK
+Track_936,Ed Sheeran,Album_102,23-08-2024,Classical,English,153907,6728394,UK
+Track_937,Ed Sheeran,Album_60,20-07-2024,R&B,Portuguese,170863,4252018,UK
+Track_938,Billie Eilish,Album_151,10-08-2024,Hip-Hop,German,176730,4143556,UK
+Track_939,BTS,Album_101,13-09-2024,Country,Portuguese,344041,7279337,India
+Track_940,Ariana Grande,Album_32,01-03-2024,Hip-Hop,Japanese,287485,916085,UK
+Track_941,The Weeknd,Album_184,08-03-2024,EDM,English,279926,9424178,Brazil
+Track_942,Bad Bunny,Album_137,08-03-2024,Indie,German,201197,5991916,Germany
+Track_943,BTS,Album_103,18-05-2024,Reggae,German,256445,8758861,Canada
+Track_944,BTS,Album_69,16-05-2024,Hip-Hop,French,206307,2524859,France
+Track_945,Bad Bunny,Album_160,14-09-2024,Jazz,Portuguese,326825,9148136,India
+Track_946,BTS,Album_25,22-11-2024,R&B,Japanese,136978,6134747,France
+Track_947,Ed Sheeran,Album_122,04-09-2024,Jazz,Hindi,355415,5557791,France
+Track_948,Drake,Album_14,10-03-2024,Reggae,Japanese,344860,1095512,UK
+Track_949,Taylor Swift,Album_119,10-03-2024,Reggae,Hindi,264189,157414,South Korea
+Track_950,Shakira,Album_102,18-02-2024,Jazz,English,306077,1937288,Mexico
+Track_951,BTS,Album_167,09-12-2024,Country,French,228979,1380105,Mexico
+Track_952,The Weeknd,Album_5,27-08-2024,Classical,Korean,226646,5391155,Canada
+Track_953,Billie Eilish,Album_36,14-09-2024,Pop,Korean,299624,244757,Canada
+Track_954,Taylor Swift,Album_173,28-08-2024,Hip-Hop,Portuguese,320591,7803229,Germany
+Track_955,Bad Bunny,Album_180,21-10-2024,Country,Japanese,179726,1773482,Germany
+Track_956,Eminem,Album_55,11-04-2024,Classical,French,345518,9261321,Canada
+Track_957,Drake,Album_41,15-08-2024,Rock,Hindi,345124,2211291,Japan
+Track_958,The Weeknd,Album_59,19-09-2024,Indie,French,241366,8116779,France
+Track_959,Billie Eilish,Album_59,20-10-2024,R&B,Portuguese,185305,4143020,South Korea
+Track_960,Eminem,Album_122,27-08-2024,Pop,Spanish,180199,2264989,South Korea
+Track_961,Ed Sheeran,Album_143,10-01-2024,R&B,German,246306,7865559,USA
+Track_962,Drake,Album_91,23-06-2024,Pop,Korean,262457,9041396,UK
+Track_963,Ariana Grande,Album_163,12-01-2024,EDM,Korean,278411,4532632,Canada
+Track_964,Taylor Swift,Album_113,04-09-2024,Rock,French,327226,9042676,Germany
+Track_965,BTS,Album_57,29-07-2024,Reggae,Japanese,290152,6587604,Canada
+Track_966,Billie Eilish,Album_61,12-06-2024,Country,French,343614,3858362,France
+Track_967,Shakira,Album_4,15-07-2024,R&B,Hindi,255442,8450903,UK
+Track_968,Ed Sheeran,Album_177,27-10-2024,Indie,Japanese,276783,5965501,South Korea
+Track_969,Drake,Album_31,20-10-2024,Indie,French,222386,9934567,South Korea
+Track_970,Drake,Album_128,19-01-2024,Rock,Portuguese,326121,6762061,India
+Track_971,Taylor Swift,Album_61,24-07-2024,EDM,English,252020,5207717,USA
+Track_972,Drake,Album_105,12-09-2024,EDM,French,142446,3519271,USA
+Track_973,BTS,Album_26,31-08-2024,Jazz,Korean,319460,6173932,France
+Track_974,Billie Eilish,Album_138,14-11-2024,R&B,Japanese,155985,3240819,Japan
+Track_975,Ariana Grande,Album_125,15-12-2024,R&B,Japanese,309497,3272206,USA
+Track_976,Ed Sheeran,Album_26,21-05-2024,R&B,German,307018,9264716,Mexico
+Track_977,BTS,Album_113,07-01-2024,Indie,English,346489,1607210,South Korea
+Track_978,BTS,Album_2,11-10-2024,Classical,Korean,206410,1542624,France
+Track_979,Ariana Grande,Album_95,17-02-2024,Indie,Korean,241334,9739102,Japan
+Track_980,Eminem,Album_59,17-12-2024,EDM,Korean,256166,1128330,Canada
+Track_981,Billie Eilish,Album_98,15-04-2024,R&B,Japanese,303589,5830406,Japan
+Track_982,BTS,Album_14,09-07-2024,Jazz,Japanese,240954,4792313,South Korea
+Track_983,Taylor Swift,Album_8,16-07-2024,Classical,Korean,292874,3731753,Canada
+Track_984,Drake,Album_81,09-09-2024,Jazz,French,245314,3541909,Canada
+Track_985,Drake,Album_14,31-05-2024,EDM,French,228131,9351277,Mexico
+Track_986,Ariana Grande,Album_55,10-02-2024,Reggae,Japanese,358622,4914318,Germany
+Track_987,Ariana Grande,Album_46,08-11-2024,R&B,Korean,161445,9051170,Canada
+Track_988,Ed Sheeran,Album_17,11-06-2024,Jazz,German,352616,4686859,Brazil
+Track_989,Shakira,Album_165,13-02-2024,EDM,French,347260,4747061,Germany
+Track_990,Ed Sheeran,Album_164,17-04-2024,Rock,Japanese,333931,9603211,USA
+Track_991,Ed Sheeran,Album_67,23-11-2024,EDM,Hindi,334930,9793515,Brazil
+Track_992,Shakira,Album_64,23-06-2024,EDM,Portuguese,122221,8080362,UK
+Track_993,The Weeknd,Album_191,02-12-2024,Jazz,Korean,243947,9581503,USA
+Track_994,BTS,Album_38,25-09-2024,Country,German,302115,5752091,Canada
+Track_995,BTS,Album_94,28-11-2024,Hip-Hop,Spanish,262695,7204362,Brazil
+Track_996,BTS,Album_142,14-07-2024,Classical,Hindi,354928,1667264,Germany
+Track_997,BTS,Album_58,28-09-2024,Hip-Hop,Portuguese,316121,2883168,India
+Track_998,Drake,Album_64,25-06-2024,Pop,German,164693,986000,South Korea
+Track_999,Billie Eilish,Album_9,27-01-2024,Country,Hindi,165548,2298400,South Korea
+Track_1000,Billie Eilish,Album_164,30-12-2024,EDM,Spanish,306717,5976059,UK
